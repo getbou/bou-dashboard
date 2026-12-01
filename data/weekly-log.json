@@ -5714,6 +5714,376 @@
         "Matriz Ventas COL (Google Sheet) no releída; el daily-log reporta 0 registros en la semana, última fecha 8/nov.",
         "Verificación visual de reporte-semanal.html pendiente de revisión manual por Luis (sin navegador en cloud)."
       ]
+    },
+    {
+      "week_id": "2026-W48",
+      "week_start": "2026-11-23",
+      "week_end": "2026-11-29",
+      "week_start_prev": "2026-11-16",
+      "week_end_prev": "2026-11-22",
+      "generated_at": "2026-12-01",
+      "generated_note": "Semana completa (lunes 23 nov a domingo 29 nov) vs semana previa (16-22 nov, valores publicados en W47). Sábado 28 y domingo 29 solo traen corte de la mañana (parcial). Tráfico/eventos GA4 tomados directo de Windsor.ai (ec./co.boufashion.com). Generado autónomamente en la nube el 1/dic. LIMITACIONES: PrestaShop sin dato los 7 días (ec./co.boufashion.com fuera de la lista blanca de red). Meta Ads sin cuentas en Windsor.ai (ads en 0/vacío, NO son ceros reales). daily-log.json leído de la rama claude/epic-galileo-sx2hyo de getbou/bou-dashboard-data (main termina el 30/sep).",
+      "headline": "La conversación en Kommo <em>se multiplicó por cinco</em>, pero la web sigue sin ventas medibles",
+      "headline_html": "Semana del <em>23 al 29 de noviembre</em>.",
+      "subtitle": "Reporte ejecutivo Ecuador + Colombia + Meta Ads, semana 23-29 nov comparada con 16-22 nov",
+      "resumen_lead": "Semana de mucha más conversación y poca venta visible. Kommo recibió 106 mensajes en Ecuador (vs 19) y 41 en Colombia (vs 10), con pico el lunes 23 (45 EC / 14 COL). La tienda EC subió a 129 sesiones (+61%) y 48 inicios de checkout, pero las 4 compras GA4 son pruebas internas de $1. El dashboard sigue ciego a PrestaShop (7 de 7 días sin dato) y a Meta Ads (8ª semana). Lo que sí se ve: Contífico facturó 4 documentos BE por $16,23 y el funnel Kommo de 30 días cuenta 5 ventas exitosas en EC y 5 en COL — la venta está ocurriendo por chat, no por la web. El reto: el tiempo de respuesta EC se degradó a ~27 min de promedio y el backlog sin responder creció de 8 a 12 (EC) y de 1 a 3 (COL).",
+      "resumen_insights": [
+        {
+          "tag": "critical",
+          "tagLabel": "Crítico",
+          "title": "Dos semanas sin poder medir ventas web",
+          "body": "PrestaShop EC/COL sin dato los 7 días (dominio boufashion.com bloqueado por la red del entorno) y Meta Ads sin cuentas en Windsor.ai por 8ª semana. Hoy no se puede saber cuánto vende la web ni qué retorna la pauta."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "Respuesta en Kommo EC más lenta y backlog creciendo",
+          "body": "Lapso medio EC ~27 min (vs 22 s en el único día medido de W47), con el viernes 27 en 72 min. Backlog EC 8 → 12 y COL 1 → 3 al cierre del domingo (15 EC / 4 COL el lunes 30)."
+        },
+        {
+          "tag": "opportunity",
+          "tagLabel": "Oportunidad",
+          "title": "Más tráfico y checkouts en EC que convertir",
+          "body": "129 sesiones (+61%), 99 usuarios (86 nuevos), 14 add_to_cart, 48 begin_checkout y 6 llegadas a pago — sin compra real. Con el checkout validado (4 pruebas OK), cada carrito abandonado es venta recuperable por WhatsApp."
+        }
+      ],
+      "ecuador": {
+        "mensajeria": {
+          "entrantes": 106,
+          "salientes": 87,
+          "prev_entrantes": 19,
+          "prev_salientes": 10,
+          "lapso_mediana_s": 1619,
+          "prev_lapso_mediana_s": 22
+        },
+        "kommo_backlog": 12,
+        "canal_mix": {
+          "Instagram DM": 123,
+          "WhatsApp": 70
+        },
+        "trafico": {
+          "ga4_usuarios": 99,
+          "ga4_sesiones": 129,
+          "ga4_ingresos_usd": 4,
+          "ga4_compras": 4,
+          "prev_ga4_usuarios": 59,
+          "prev_ga4_sesiones": 80,
+          "prev_ga4_ingresos_usd": 1,
+          "prev_ga4_compras": 1
+        },
+        "ventas": {
+          "prestashop_pedidos": 0,
+          "prestashop_total_usd": 0,
+          "prev_prestashop_pedidos": 0,
+          "prev_prestashop_total_usd": 0
+        },
+        "funnel_kommo": {
+          "total": 76,
+          "window_days": 30,
+          "leads_nuevos_kommo_api": 8,
+          "etapas": {
+            "Reacciones y Comentarios": 25,
+            "Sorteos y concursos": 16,
+            "Colaboraciones": 12,
+            "Ventas Perdidos": 7,
+            "leads Tibios (interacción)": 6,
+            "Ventas Exitosas": 5,
+            "R.Comentarios Revisados": 2,
+            "BOU SESSION": 1,
+            "SPAM": 1,
+            "PRUEBA AGENTE IA": 1
+          }
+        },
+        "alerta": {
+          "label": "Segunda semana sin ventas web medibles; las 4 compras GA4 son pruebas de $1",
+          "text": "PrestaShop sigue inaccesible desde el dashboard (ec.boufashion.com bloqueado por la lista blanca de red, re-verificado 1/dic): 0 pedidos publicados son 'sin dato', no cero real. GA4: 4 purchase por $4, todos del artículo 'PRUEBA BOU — no comprar' (sáb 28 y dom 29). Contífico: 4 documentos BE por $16,23 (vs 0 la semana previa). El funnel Kommo 30d marca 5 'Ventas Exitosas': hay ventas cerrándose por chat que la web no ve."
+        },
+        "ga4_eventos": [
+          {
+            "event_name": "page_view",
+            "event_count": 497
+          },
+          {
+            "event_name": "user_engagement",
+            "event_count": 401
+          },
+          {
+            "event_name": "view_item_list",
+            "event_count": 164
+          },
+          {
+            "event_name": "session_start",
+            "event_count": 129
+          },
+          {
+            "event_name": "view_item",
+            "event_count": 90
+          },
+          {
+            "event_name": "scroll",
+            "event_count": 88
+          },
+          {
+            "event_name": "first_visit",
+            "event_count": 86
+          },
+          {
+            "event_name": "form_start",
+            "event_count": 74
+          }
+        ],
+        "ga4_eventos_nota": "Solo ec.boufashion.com (bouentertainment.com ya no registra eventos). page_view = páginas vistas; user_engagement = tiempo activo; view_item_list = listados/categorías vistos; session_start = sesiones; view_item = fichas de producto abiertas; scroll = scroll al 90%; first_visit = usuarios nuevos (86 de 99); form_start = formularios iniciados (62 form_submit — probablemente login/registro/checkout).",
+        "ga4_eventos_clave": [
+          {
+            "event_name": "begin_checkout",
+            "event_count": 48
+          },
+          {
+            "event_name": "add_to_cart",
+            "event_count": 14
+          },
+          {
+            "event_name": "purchase",
+            "event_count": 4
+          }
+        ],
+        "ga4_eventos_clave_nota": "Embudo EC: 90 view_item → 14 add_to_cart → 2 view_cart → 48 begin_checkout → 10 add_shipping_info → 6 add_payment_info → 4 purchase (las 4 son pruebas internas de $1). 6 llegadas a pago y ninguna compra real; begin_checkout 3,4x mayor que add_to_cart sugiere que el evento se dispara de más (recargas del checkout) o hay carritos que entran directo al checkout.",
+        "ga4_canales": [
+          {
+            "channel": "Direct",
+            "sessions": 51
+          },
+          {
+            "channel": "Organic Search",
+            "sessions": 46
+          },
+          {
+            "channel": "Organic Social",
+            "sessions": 28
+          },
+          {
+            "channel": "Referral",
+            "sessions": 3
+          },
+          {
+            "channel": "Unassigned",
+            "sessions": 1
+          }
+        ],
+        "ga4_articulos": [
+          {
+            "item_name": "PRUEBA BOU — no comprar",
+            "items_purchased": 4,
+            "item_revenue": 4
+          }
+        ],
+        "ga4_articulos_nota": "Único artículo comprado otra vez es el producto de prueba (4 × $1, sáb 28 y dom 29). Excluirlo del análisis comercial; si las pruebas ya terminaron, despublicarlo para que no ensucie GA4."
+      },
+      "colombia": {
+        "mensajeria": {
+          "entrantes": 41,
+          "salientes": 61,
+          "prev_entrantes": 10,
+          "prev_salientes": 2,
+          "lapso_mediana_s": 839,
+          "prev_lapso_mediana_s": null
+        },
+        "kommo_backlog": 3,
+        "canal_mix": {
+          "WhatsApp": 96,
+          "Instagram DM": 6
+        },
+        "trafico": {
+          "ga4_usuarios": 0,
+          "ga4_sesiones": 1,
+          "ga4_ingresos_usd": 0,
+          "ga4_compras": 0,
+          "prev_ga4_usuarios": 4,
+          "prev_ga4_sesiones": 6,
+          "prev_ga4_ingresos_usd": 0,
+          "prev_ga4_compras": 0
+        },
+        "ventas": {
+          "prestashop_pedidos": 0,
+          "prestashop_total_cop": 0,
+          "prev_prestashop_pedidos": 1,
+          "prev_prestashop_total_cop": 272000
+        },
+        "funnel_kommo": {
+          "total": 13,
+          "window_days": 30,
+          "leads_nuevos_kommo_api": 2,
+          "etapas": {
+            "Ventas Exitosas": 5,
+            "leads Tibios (interacción)": 5,
+            "Por entregar": 2,
+            "leads Calientes (datos bancarios)": 1
+          }
+        },
+        "alerta": {
+          "label": "Web COL prácticamente sin tráfico (1 sesión); la venta pasa por WhatsApp",
+          "text": "GA4 registró 1 sesión en co.boufashion.com en toda la semana. Mensajería COL subió a 41 entrantes / 61 salientes (vs 10/2), casi todo WhatsApp. PrestaShop COL sin dato toda la semana (dominio bloqueado). Matriz de ventas COL sin registros (última fecha 8/nov). Funnel Kommo 30d: 5 Ventas Exitosas, 2 Por entregar."
+        },
+        "ga4_eventos": [
+          {
+            "event_name": "page_view",
+            "event_count": 1
+          },
+          {
+            "event_name": "session_start",
+            "event_count": 1
+          },
+          {
+            "event_name": "view_item",
+            "event_count": 1
+          }
+        ],
+        "ga4_eventos_nota": "Una sola visita en la semana (lun 23, Direct) que abrió una ficha de producto. Sin datos suficientes para analizar comportamiento.",
+        "ga4_eventos_clave": [],
+        "ga4_eventos_clave_nota": "Sin add_to_cart, begin_checkout ni purchase en COL.",
+        "ga4_canales": [
+          {
+            "channel": "Direct",
+            "sessions": 1
+          }
+        ],
+        "ga4_articulos": [],
+        "ga4_articulos_nota": "Sin purchase GA4 COL; no se pudo verificar el bug histórico de item_revenue=0."
+      },
+      "ads": {
+        "meta_spend_usd": 0,
+        "meta_compras": 0,
+        "meta_ingresos_usd": 0,
+        "meta_roas": null,
+        "meta_cpa_usd": null,
+        "meta_impresiones": 0,
+        "meta_alcance": 0,
+        "meta_clics": 0,
+        "meta_link_clics": 0,
+        "meta_ctr": null,
+        "meta_frecuencia": null,
+        "prev_meta_spend_usd": 0,
+        "prev_meta_compras": 0,
+        "prev_meta_ingresos_usd": 0,
+        "prev_meta_roas": null,
+        "prev_meta_impresiones": 0,
+        "prev_meta_alcance": 0,
+        "prev_meta_clics": 0,
+        "eficiencia": {
+          "ctr": null,
+          "cpm": null,
+          "cpc": null,
+          "freq_max": null,
+          "freq_max_adset": null,
+          "cpa": null,
+          "note": "Sin dato Meta: Windsor.ai facebook sin cuentas configuradas (re-verificado 1/dic). No son ceros reales."
+        },
+        "ad_sets": [],
+        "nota": "Windsor.ai (facebook) responde 'No facebook accounts are configured' (1/dic). Octava semana consecutiva sin dato de Meta Ads; spend, ROAS y frecuencia en 0/null NO representan inversión cero real."
+      },
+      "hallazgos_tecnicos": [
+        {
+          "tag": "critical",
+          "tagLabel": "Crítico",
+          "title": "PrestaShop sigue inaccesible tras migrar a boufashion.com",
+          "body": "bouentertainment.com/api responde 301 → ec.boufashion.com/api y el proxy de salida rechaza ec./co.boufashion.com (re-verificado 1/dic, conexión rechazada). 7 de 7 días con prestashop_* null; segunda semana consecutiva.",
+          "action": "Agregar ec.boufashion.com y co.boufashion.com (o *.boufashion.com) a la lista blanca de red de la organización y actualizar las URLs del webservice en las tareas diaria/cierre."
+        },
+        {
+          "tag": "critical",
+          "tagLabel": "Crítico",
+          "title": "Meta Ads sin cuentas en Windsor.ai (8ª semana)",
+          "body": "get_data facebook devuelve 'No facebook accounts are configured'. Sin spend, ROAS, frecuencia ni ad sets.",
+          "action": "Entrar a onboard.windsor.ai?datasource=facebook y seleccionar la cuenta publicitaria 877286016115641."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "daily-log mide GA4 EC con el hostname viejo",
+          "body": "Los campos ga4_usuarios_ec/ga4_sesiones_ec del daily-log suman 20 usuarios / 24 sesiones en la semana, mientras Windsor.ai para ec.boufashion.com da 99 / 129. La tarea diaria sigue filtrando bouentertainment.com. Este reporte usó Windsor directo.",
+          "action": "Actualizar el filtro de hostname de la tarea diaria a ec.boufashion.com / co.boufashion.com (mantener los viejos por compatibilidad)."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "Datos diarios sin mergear a main desde el 30/sep",
+          "body": "El main de getbou/bou-dashboard-data termina el 30/sep; cada corrida diaria deja su daily-log en una rama claude/* distinta. Este reporte leyó la rama claude/epic-galileo-sx2hyo (30/nov 23:12 UTC).",
+          "action": "Revisar por qué el auto-merge de las tareas diaria/cierre no se completa y consolidar la última rama en main."
+        }
+      ],
+      "hallazgos_ventas": [
+        {
+          "tag": "critical",
+          "tagLabel": "Crítico",
+          "title": "6 personas llegaron a pagar en EC y ninguna compró",
+          "body": "Embudo GA4 EC: 14 add_to_cart → 48 begin_checkout → 10 add_shipping_info → 6 add_payment_info → 0 compras reales (4 purchase = pruebas de $1). El checkout funciona; algo frena el pago.",
+          "action": "Revisar en el back-office de ec.boufashion.com los carritos abandonados 23-29/nov y contactarlos por WhatsApp; validar métodos de pago y costo de envío mostrado en el paso de pago."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "Pico de mensajería sin capacidad de respuesta",
+          "body": "EC 106 entrantes (vs 19), 123 de 193 interacciones por Instagram DM. Lapso medio subió a ~27 min y el backlog terminó en 12 (15 el lunes). Leads nuevos Kommo EC: 8.",
+          "action": "Asignar responsable de Instagram DM en horario pico y meta de respuesta < 15 min; vaciar backlog cada mañana."
+        },
+        {
+          "tag": "opportunity",
+          "tagLabel": "Oportunidad",
+          "title": "Colombia vende por WhatsApp, no por la web",
+          "body": "COL 41 entrantes / 61 salientes (vs 10/2), 96 de 102 por WhatsApp; funnel 30d con 5 Ventas Exitosas y 2 Por entregar, pero 1 sola sesión web en la semana.",
+          "action": "Registrar las ventas por chat en la Matriz de Ventas COL (sin registros desde el 8/nov) para que el reporte las vea."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "Tráfico EC recupera pero sin pauta medible",
+          "body": "129 sesiones EC (vs 80): Direct 51, Organic Search 46, Organic Social 28, Referral 3. Referral sigue muy bajo (34 antes del cambio de dominio).",
+          "action": "Actualizar links de bio/Linktree/WhatsApp al dominio nuevo y reconectar Meta en Windsor para medir la pauta."
+        }
+      ],
+      "acciones": [
+        {
+          "title": "Habilitar *.boufashion.com en la lista blanca de red",
+          "body": "Sin esto el dashboard no ve ventas PrestaShop EC/COL (2 semanas a ciegas).",
+          "owner": "Luis / admin de la organización",
+          "timing": "Hoy"
+        },
+        {
+          "title": "Reconectar Meta Ads en Windsor.ai",
+          "body": "Seleccionar la cuenta 877286016115641 en onboard.windsor.ai para recuperar spend, ROAS y ad sets.",
+          "owner": "Luis",
+          "timing": "Hoy"
+        },
+        {
+          "title": "Recuperar carritos abandonados EC",
+          "body": "6 llegadas a pago y 48 checkouts iniciados sin compra real: revisar back-office y contactar por WhatsApp.",
+          "owner": "Equipo comercial EC",
+          "timing": "Mié 2/dic"
+        },
+        {
+          "title": "Bajar el tiempo de respuesta en Kommo",
+          "body": "Backlog 15 EC / 4 COL al lunes 30; lapso medio EC ~27 min. Responsable de Instagram DM y meta < 15 min.",
+          "owner": "Equipo comercial EC/COL",
+          "timing": "Esta semana"
+        },
+        {
+          "title": "Corregir hostname GA4 y auto-merge del daily-log",
+          "body": "Tarea diaria: filtrar ec./co.boufashion.com y mergear su rama a main en getbou/bou-dashboard-data.",
+          "owner": "Luis",
+          "timing": "Esta semana"
+        }
+      ],
+      "notas_verificacion": [
+        "Semana: lun 23 a dom 29 nov 2026 (ISO W48); previa 16-22 nov tomada de lo publicado en W47.",
+        "daily-log.json leído de la rama claude/epic-galileo-sx2hyo de getbou/bou-dashboard-data (commit 30/nov 23:12 UTC); main de ese repo termina el 30/sep. Sáb 28 y dom 29 parcial=true (solo corte de mañana); dom 29 trae 0 mensajes BE.",
+        "PrestaShop: prestashop_* null los 7 días (301 → ec./co.boufashion.com; re-verificado 1/dic: conexión rechazada por el proxy). Ventas publicadas en 0 = SIN DATO, no cero real.",
+        "GA4 tráfico, eventos, canales y artículos vía Windsor.ai (propiedad 414923086), hostnames ec.boufashion.com (EC) y co.boufashion.com (COL); usuarios = suma de usuarios activos diarios. Las 4 compras ($4) son el producto de prueba.",
+        "Meta Ads (Windsor.ai facebook) falló el 1/dic: 'No facebook accounts are configured'; ads en 0/vacío.",
+        "Lapso de respuesta: promedio de los días con valor (EC y COL lun-vie). Backlog y funnel Kommo: snapshot del dom 29/nov. canal_mix = suma lun-dom.",
+        "Contífico: 4 documentos BE por $16,23 (2 el 23/nov, 1 el 26, 1 el 27) vs 0 la previa.",
+        "Matriz Ventas COL no releída; el daily-log reporta 0 registros en la semana.",
+        "Verificación visual de reporte-semanal.html pendiente de revisión manual por Luis (sin navegador en cloud)."
+      ]
     }
   ]
 }
