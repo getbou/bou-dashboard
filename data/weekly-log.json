@@ -2,7 +2,7 @@
   "meta": {
     "descripcion": "Histórico semanal ejecutivo BOU Entertainment (Ecuador + Colombia + Meta Ads). Una entrada por semana, generada cada martes a partir de data/daily-log.json, Kommo API y Windsor.ai.",
     "fuente": "data/daily-log.json (agregado por semana) + Kommo API v4 (funnel, conteo por leads creados en la semana) + Windsor.ai (Meta Ads + GA4)",
-    "ultima_actualizacion": "2026-10-27"
+    "ultima_actualizacion": "2026-12-08"
   },
   "weeks": [
     {
@@ -6083,6 +6083,526 @@
         "Contífico: 4 documentos BE por $16,23 (2 el 23/nov, 1 el 26, 1 el 27) vs 0 la previa.",
         "Matriz Ventas COL no releída; el daily-log reporta 0 registros en la semana.",
         "Verificación visual de reporte-semanal.html pendiente de revisión manual por Luis (sin navegador en cloud)."
+      ]
+    },
+    {
+      "week_id": "2026-W49",
+      "week_start": "2026-11-30",
+      "week_end": "2026-12-06",
+      "week_start_prev": "2026-11-23",
+      "week_end_prev": "2026-11-29",
+      "generated_at": "2026-12-08",
+      "generated_note": "Semana completa (lunes 30 nov a domingo 6 dic) vs semana previa (23-29 nov). Sáb 5 y dom 6 en daily-log solo traen corte de la mañana (parcial). Tráfico/eventos GA4 y Meta Ads tomados directo de Windsor.ai (ec./co.boufashion.com; usuarios = activos deduplicados de la semana, en ambas semanas). Generado autónomamente en la nube el 8/dic. LIMITACIONES: PrestaShop sin dato los 7 días (ec./co.boufashion.com fuera de la lista blanca de red). daily-log.json leído de la rama claude/epic-galileo-uf6oln de getbou/bou-dashboard-data (main termina el 30/sep).",
+      "headline": "Vuelve la pauta de Meta, el tráfico EC <em>se duplica</em> y aparece la primera venta web real",
+      "headline_html": "Semana del <em>30 de noviembre al 6 de diciembre</em>.",
+      "subtitle": "Reporte ejecutivo Ecuador + Colombia + Meta Ads, semana 30 nov-6 dic comparada con 23-29 nov",
+      "resumen_lead": "Semana de cambio de ritmo en Ecuador. La tienda EC pasó de 128 a 255 sesiones (+99%) y de 91 a 187 usuarios, con el salto desde el jueves 3 — antes de que arrancara la pauta — y cerró la primera compra web real en semanas: una camiseta Papaya Dada de $27,99 que llegó por Organic Social. Meta Ads volvió a verse en Windsor.ai tras 8 semanas: 6 ad sets de Don Medardo y La Papaya Dada gastaron $53,42 solo el sábado y domingo, con 68.202 impresiones y 1.204 link clicks, pero GA4 solo ve 23 sesiones Paid Social — el 98% de los clics no llega medido a la web. Kommo EC respondió más que lo que recibió (111 salidas vs 95 entradas) y el lapso medio bajó de ~27 a ~16 min, con 14 leads nuevos (vs 8). Colombia se enfrió: tráfico -35% (168 → 109 sesiones), mensajes entrantes 41 → 32 y respuestas 61 → 25, con lapso medio subiendo a ~23 min. PrestaShop sigue ciego (3ª semana).",
+      "resumen_insights": [
+        {
+          "tag": "critical",
+          "tagLabel": "Crítico",
+          "title": "La pauta genera clics que la web no ve",
+          "body": "Meta reporta 1.204 link clicks en 2 días; GA4 EC registra solo 23 sesiones Paid Social en toda la semana (~2%). O faltan UTMs en los anuncios, o los clics no cargan la página (tiempo de carga, redirect bouentertainment → boufashion). Sin arreglarlo no se puede medir el ROAS de la pauta que acaba de arrancar."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "Colombia pierde tracción en web y chat",
+          "body": "Sesiones COL -35% (168 → 109), usuarios -36%, mensajes entrantes 41 → 32, respuestas 61 → 25 y lapso medio ~14 → ~23 min. Leads nuevos COL: 1 en la semana. Funnel 30d con 2 leads calientes (datos bancarios) y 2 por entregar sin cerrar."
+        },
+        {
+          "tag": "opportunity",
+          "tagLabel": "Oportunidad",
+          "title": "EC duplica tráfico y carritos: hay venta por capturar",
+          "body": "255 sesiones, 195 fichas de producto vistas, 36 add_to_cart (vs 14) y 42 begin_checkout, pero solo 2 llegan a envío y 1 compra. Cada checkout abandonado es venta recuperable; con Meta ya activo, el embudo EC es donde más rinde cada dólar."
+        }
+      ],
+      "ecuador": {
+        "mensajeria": {
+          "entrantes": 95,
+          "salientes": 111,
+          "prev_entrantes": 106,
+          "prev_salientes": 87,
+          "lapso_mediana_s": 933,
+          "prev_lapso_mediana_s": 1619
+        },
+        "kommo_backlog": 9,
+        "canal_mix": {
+          "Instagram DM": 121,
+          "WhatsApp": 85
+        },
+        "trafico": {
+          "ga4_usuarios": 187,
+          "ga4_sesiones": 255,
+          "ga4_ingresos_usd": 27.99,
+          "ga4_compras": 1,
+          "prev_ga4_usuarios": 91,
+          "prev_ga4_sesiones": 128,
+          "prev_ga4_ingresos_usd": 4,
+          "prev_ga4_compras": 4
+        },
+        "ventas": {
+          "prestashop_pedidos": 0,
+          "prestashop_total_usd": 0,
+          "prev_prestashop_pedidos": 0,
+          "prev_prestashop_total_usd": 0
+        },
+        "funnel_kommo": {
+          "total": 103,
+          "window_days": 30,
+          "leads_nuevos_kommo_api": 14,
+          "etapas": {
+            "Reacciones y Comentarios": 29,
+            "leads Tibios (interacción)": 21,
+            "Sorteos y concursos": 18,
+            "Colaboraciones": 11,
+            "Leads perdidos": 8,
+            "Leads ganados": 5,
+            "BOU SESSION": 2,
+            "R.Comentarios Revisados": 2,
+            "leads Calientes (datos bancarios)": 2,
+            "Transferido por IA": 2,
+            "Por entregar": 1,
+            "CAMBIOS Y DEVOLUCIONES": 1,
+            "SPAM": 1
+          }
+        },
+        "alerta": {
+          "label": "Primera venta web real en semanas — y llegó por orgánico, no por la pauta",
+          "text": "GA4 EC registra 1 compra de $27,99 (Camiseta Papaya Dada Regions Blanca, talla L) atribuida a Organic Social. Las 4 compras de la semana previa eran pruebas de $1. PrestaShop sigue sin lectura (bouentertainment.com/api → 301 a ec.boufashion.com, dominio fuera de la lista blanca; re-verificado 8/dic): 0 pedidos publicados = SIN DATO. Tráfico +99% (128 → 255 sesiones), con el salto desde el jueves 3 (40-52 sesiones/día vs ~25)."
+        },
+        "ga4_eventos": [
+          {
+            "event_name": "page_view",
+            "event_count": 896
+          },
+          {
+            "event_name": "user_engagement",
+            "event_count": 727
+          },
+          {
+            "event_name": "view_item_list",
+            "event_count": 354
+          },
+          {
+            "event_name": "session_start",
+            "event_count": 253
+          },
+          {
+            "event_name": "view_item",
+            "event_count": 195
+          },
+          {
+            "event_name": "scroll",
+            "event_count": 180
+          },
+          {
+            "event_name": "first_visit",
+            "event_count": 171
+          },
+          {
+            "event_name": "form_start",
+            "event_count": 65
+          }
+        ],
+        "ga4_eventos_nota": "ec.boufashion.com. page_view = páginas vistas (3,5 por sesión); user_engagement = tiempo activo; view_item_list = categorías/listados; session_start = sesiones; view_item = fichas de producto (195, x2,2 vs 90); scroll = scroll al 90%; first_visit = usuarios nuevos (171 de 187); form_start = formularios iniciados (31 form_submit, probablemente login/registro/checkout).",
+        "ga4_eventos_clave": [
+          {
+            "event_name": "begin_checkout",
+            "event_count": 42
+          },
+          {
+            "event_name": "add_to_cart",
+            "event_count": 36
+          },
+          {
+            "event_name": "purchase",
+            "event_count": 1
+          }
+        ],
+        "ga4_eventos_clave_nota": "Embudo EC: 195 view_item → 36 add_to_cart → 6 view_cart → 42 begin_checkout → 2 add_shipping_info → 4 add_payment_info → 1 purchase ($27,99, real). add_to_cart subió de 14 a 36 (x2,6); el cuello de botella es el paso de checkout a envío (42 → 2).",
+        "ga4_canales": [
+          {
+            "channel": "Organic Social",
+            "sessions": 83
+          },
+          {
+            "channel": "Direct",
+            "sessions": 67
+          },
+          {
+            "channel": "Organic Search",
+            "sessions": 52
+          },
+          {
+            "channel": "Referral",
+            "sessions": 24
+          },
+          {
+            "channel": "Paid Social",
+            "sessions": 23
+          },
+          {
+            "channel": "Paid Search",
+            "sessions": 3
+          },
+          {
+            "channel": "Unassigned",
+            "sessions": 3
+          },
+          {
+            "channel": "AI Assistant",
+            "sessions": 1
+          }
+        ],
+        "ga4_articulos": [
+          {
+            "item_name": "Camiseta Papaya Dada Regions Blanca (Tamaño: L - Color: Blanco)",
+            "items_purchased": 1,
+            "item_revenue": 27.99
+          }
+        ],
+        "ga4_articulos_nota": "Única compra real de la semana; el producto de prueba 'PRUEBA BOU — no comprar' ya no registró compras."
+      },
+      "colombia": {
+        "mensajeria": {
+          "entrantes": 32,
+          "salientes": 25,
+          "prev_entrantes": 41,
+          "prev_salientes": 61,
+          "lapso_mediana_s": 1382,
+          "prev_lapso_mediana_s": 839
+        },
+        "kommo_backlog": 2,
+        "canal_mix": {
+          "WhatsApp": 57
+        },
+        "trafico": {
+          "ga4_usuarios": 65,
+          "ga4_sesiones": 109,
+          "ga4_ingresos_usd": 0,
+          "ga4_ingresos_cop": 48800,
+          "ga4_compras": 1,
+          "prev_ga4_usuarios": 102,
+          "prev_ga4_sesiones": 168,
+          "prev_ga4_ingresos_usd": 0,
+          "prev_ga4_ingresos_cop": 173000,
+          "prev_ga4_compras": 1
+        },
+        "ventas": {
+          "prestashop_pedidos": 0,
+          "prestashop_total_cop": 0,
+          "prev_prestashop_pedidos": 0,
+          "prev_prestashop_total_cop": 0
+        },
+        "funnel_kommo": {
+          "total": 15,
+          "window_days": 30,
+          "leads_nuevos_kommo_api": 1,
+          "etapas": {
+            "leads Tibios (interacción)": 7,
+            "Ventas Exitosas": 4,
+            "leads Calientes (datos bancarios)": 2,
+            "Por entregar": 2
+          }
+        },
+        "alerta": {
+          "label": "Tráfico COL cae 35% y la venta web sigue en COP fuera del total USD",
+          "text": "co.boufashion.com: 109 sesiones (vs 168) y 65 usuarios (vs 102). 1 compra GA4 por 48.800 COP (Libreta 'Bailando triste…'), publicada en ga4_ingresos_cop — GA4 reporta COL en COP, por eso ga4_ingresos_usd queda en 0 para no mezclar monedas en el total. Matriz COL: 1 registro de 161.000 COP (01/dic). PrestaShop COL sin lectura (sin dato, no cero). Corrección: W48 publicó COL con 1 sesión por un filtro de hostname; el dato real de Windsor era 168 sesiones / 102 usuarios / 1 compra de 173.000 COP, usado aquí como semana previa."
+        },
+        "ga4_eventos": [
+          {
+            "event_name": "page_view",
+            "event_count": 439
+          },
+          {
+            "event_name": "user_engagement",
+            "event_count": 351
+          },
+          {
+            "event_name": "view_item_list",
+            "event_count": 169
+          },
+          {
+            "event_name": "view_item",
+            "event_count": 113
+          },
+          {
+            "event_name": "session_start",
+            "event_count": 109
+          },
+          {
+            "event_name": "scroll",
+            "event_count": 103
+          },
+          {
+            "event_name": "form_start",
+            "event_count": 53
+          },
+          {
+            "event_name": "first_visit",
+            "event_count": 50
+          }
+        ],
+        "ga4_eventos_nota": "co.boufashion.com. page_view = páginas vistas (4 por sesión, mejor profundidad que EC); view_item_list = listados; view_item = fichas de producto; form_start = 53 formularios iniciados / 24 enviados; first_visit = 50 usuarios nuevos de 65 (77%).",
+        "ga4_eventos_clave": [
+          {
+            "event_name": "purchase",
+            "event_count": 1
+          }
+        ],
+        "ga4_eventos_clave_nota": "En COL solo 'purchase' está marcado como evento clave. Embudo completo: 113 view_item → 22 add_to_cart → 3 view_cart → 24 begin_checkout → 2 add_shipping_info → 2 add_payment_info → 1 purchase. Conviene marcar add_to_cart y begin_checkout como eventos clave también en la vista COL (en EC sí lo están).",
+        "ga4_canales": [
+          {
+            "channel": "Organic Search",
+            "sessions": 41
+          },
+          {
+            "channel": "Referral",
+            "sessions": 32
+          },
+          {
+            "channel": "Direct",
+            "sessions": 26
+          },
+          {
+            "channel": "Organic Social",
+            "sessions": 8
+          },
+          {
+            "channel": "AI Assistant",
+            "sessions": 1
+          },
+          {
+            "channel": "Paid Social",
+            "sessions": 1
+          }
+        ],
+        "ga4_articulos": [
+          {
+            "item_name": "Libreta Bailando triste, Cantando triste, saltando triste",
+            "items_purchased": 1,
+            "item_revenue": 36800
+          }
+        ],
+        "ga4_articulos_nota": "item_revenue COL ya no viene en 0 (bug de semanas pasadas resuelto en esta compra): 36.800 COP de artículo vs 48.800 COP de purchase_revenue — la diferencia (12.000 COP) probablemente es envío. Valores en COP."
+      },
+      "ads": {
+        "meta_spend_usd": 53.42,
+        "meta_compras": 0,
+        "meta_ingresos_usd": 0,
+        "meta_roas": 0.0,
+        "meta_cpa_usd": null,
+        "meta_impresiones": 68202,
+        "meta_alcance": 59364,
+        "meta_clics": 3004,
+        "meta_link_clics": 1204,
+        "meta_ctr": 4.4,
+        "meta_frecuencia": 1.15,
+        "prev_meta_spend_usd": 0,
+        "prev_meta_compras": 0,
+        "prev_meta_ingresos_usd": 0,
+        "prev_meta_roas": null,
+        "prev_meta_cpa_usd": null,
+        "prev_meta_impresiones": 0,
+        "prev_meta_alcance": 0,
+        "prev_meta_clics": 0,
+        "prev_meta_link_clics": 0,
+        "prev_meta_ctr": null,
+        "prev_meta_frecuencia": null,
+        "eficiencia": {
+          "ctr": 4.4,
+          "cpm": 0.78,
+          "cpc": 0.018,
+          "freq_max": 1.2,
+          "freq_max_adset": "A | Intereses Cumbia + Musica latina | EC 18-40",
+          "cpa": null,
+          "note": "Solo 2 días de pauta (sáb 5 y dom 6/dic). CPM $0.78 y CPC $0.018 muy bajos; frecuencia máx 1.20x, sin fatiga. 0 compras atribuidas en la semana → CPA sin dato (la 1ª compra Meta, $55,98, cayó el lun 7/dic = W50). Costo por link click $0.044."
+        },
+        "ad_sets": [
+          {
+            "adset_name": "A | Intereses Cumbia + Musica latina | EC 18-40",
+            "campaign_name": "EC | La Papaya Dada | F1 Frio | Trafico",
+            "status": "ACTIVE",
+            "spend": 11.71,
+            "impressions": 14091,
+            "reach": 11783,
+            "frequency": 1.1959,
+            "clicks": 500,
+            "link_clicks": 435,
+            "purchases": 0
+          },
+          {
+            "adset_name": "B | Amplio | EC 18-40",
+            "campaign_name": "EC | La Papaya Dada | F1 Frio | Trafico",
+            "status": "ACTIVE",
+            "spend": 11.37,
+            "impressions": 13560,
+            "reach": 11523,
+            "frequency": 1.1768,
+            "clicks": 484,
+            "link_clicks": 423,
+            "purchases": 0
+          },
+          {
+            "adset_name": "A | Intereses Cumbia | EC 18-55",
+            "campaign_name": "EC | Don Medardo | F1 Frio | Trafico",
+            "status": "ACTIVE",
+            "spend": 10.55,
+            "impressions": 13485,
+            "reach": 11970,
+            "frequency": 1.1266,
+            "clicks": 977,
+            "link_clicks": 123,
+            "purchases": 0
+          },
+          {
+            "adset_name": "B | Amplio | EC 18-55",
+            "campaign_name": "EC | Don Medardo | F1 Frio | Trafico",
+            "status": "ACTIVE",
+            "spend": 10.11,
+            "impressions": 12683,
+            "reach": 10799,
+            "frequency": 1.1745,
+            "clicks": 901,
+            "link_clicks": 134,
+            "purchases": 0
+          },
+          {
+            "adset_name": "C | Video ThruPlay | EC 18-55",
+            "campaign_name": "EC | Don Medardo | F1 Frio | Video ThruPlay",
+            "status": "ACTIVE",
+            "spend": 4.94,
+            "impressions": 7931,
+            "reach": 7465,
+            "frequency": 1.0624,
+            "clicks": 95,
+            "link_clicks": 45,
+            "purchases": 0
+          },
+          {
+            "adset_name": "C | Video ThruPlay | EC 18-40",
+            "campaign_name": "EC | La Papaya Dada | F1 Frio | Video ThruPlay",
+            "status": "ACTIVE",
+            "spend": 4.74,
+            "impressions": 6452,
+            "reach": 5824,
+            "frequency": 1.1078,
+            "clicks": 47,
+            "link_clicks": 44,
+            "purchases": 0
+          }
+        ],
+        "nota": "Meta Ads vuelve a tener datos en Windsor.ai (cuenta 877286016115641) tras 8 semanas sin cuentas configuradas. 4 campañas / 6 ad sets EC (Don Medardo y La Papaya Dada, fase F1 Frío: tráfico + video ThruPlay) con gasto solo el 5 y 6/dic; Windsor no devuelve filas antes del 5/dic, así que la semana previa en 0 es coherente con 'sin pauta activa', no con 'sin dato'. Compras/valores omni_purchase llegan null en la semana."
+      },
+      "hallazgos_tecnicos": [
+        {
+          "tag": "critical",
+          "tagLabel": "Crítico",
+          "title": "PrestaShop EC/COL sigue sin lectura (3ª semana)",
+          "body": "bouentertainment.com/api y co.bouentertainment.com/api responden 301 → ec./co.boufashion.com; ese dominio no está en la lista blanca del entorno (re-verificado hoy 8/dic: conexión rechazada por el proxy). prestashop_* null los 7 días desde el 18/nov.",
+          "action": "Agregar ec.boufashion.com y co.boufashion.com a la lista blanca de red de la organización y actualizar la URL base del webservice en las tareas diaria/cierre."
+        },
+        {
+          "tag": "critical",
+          "tagLabel": "Crítico",
+          "title": "Clics de Meta sin trazabilidad en GA4",
+          "body": "1.204 link clicks (Meta) vs 23 sesiones Paid Social (GA4 EC) y 1 en COL. Los ad sets de Tráfico 'Intereses Cumbia' y 'Amplio 18-55' tienen 977/901 clics totales pero solo 123/134 link clicks (gran parte son clics al perfil o al video).",
+          "action": "Revisar que cada anuncio tenga utm_source=facebook&utm_medium=paid_social apuntando directo a ec.boufashion.com (no a bouentertainment.com, que redirige y puede perder parámetros)."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "GA4 COL reporta ingresos en COP; W48 COL estaba subcontado",
+          "body": "purchase_revenue de co.boufashion.com llega en COP (48.800 esta semana, 173.000 la previa). Se publica en ga4_ingresos_cop y ga4_ingresos_usd queda en 0 para no mezclar monedas. Además, W48 publicó COL con 1 sesión (filtro de hostname); Windsor muestra 168: la comparación de esta semana usa el dato corregido.",
+          "action": "Decidir conversión COP→USD para el total GA4 del hero y corregir el filtro de hostname COL en la tarea diaria (daily-log sigue con ga4_*_col = 0)."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "daily-log.json sigue fuera de main y Meta solo en un día",
+          "body": "Las tareas diaria/cierre publican en ramas claude/* de bou-dashboard-data (main termina el 30/sep). Además, daily-log solo tiene meta_* el 6/dic (corte de mañana, $11,32), cuando Windsor da $53,42 entre el 5 y 6/dic; GA4 EC en daily-log suma 102 sesiones vs 255 en Windsor.",
+          "action": "Aplicar el auto-merge a main en las tareas diaria/cierre y re-procesar sáb/dom con el cierre, o tomar GA4/Meta semanal siempre de Windsor (como en este reporte)."
+        }
+      ],
+      "hallazgos_ventas": [
+        {
+          "tag": "opportunity",
+          "tagLabel": "Oportunidad",
+          "title": "Primera venta web real: camiseta Papaya Dada vía Organic Social",
+          "body": "1 compra de $27,99 en EC atribuida a Organic Social (83 sesiones, el canal #1 de la semana). Coincide con la campaña de La Papaya Dada en Meta, que pudo empujar búsqueda/visita orgánica a Instagram.",
+          "action": "Repetir contenido orgánico de Papaya Dada en Instagram y medir con UTMs distintas orgánico vs pauta."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "Pauta muy barata pero aún sin compras",
+          "body": "$53,42 en 2 días: CPM $0.78, CPC $0.018, costo por link click $0.044, frecuencia 1.15x (máx 1.20x en 'A | Intereses Cumbia + Musica latina | EC 18-40', sin fatiga). 0 compras en la semana; la primera ($55,98, ROAS 3,51 del día) llegó el lunes 7/dic.",
+          "action": "Dejar correr F1 Frío al menos 7 días antes de juzgar; mover presupuesto hacia 'Intereses Cumbia + Música latina 18-40' y 'Amplio 18-40' (435/423 link clicks, los más eficientes)."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "Checkout EC se rompe entre inicio y envío",
+          "body": "42 begin_checkout → 2 add_shipping_info → 4 add_payment_info → 1 purchase. 36 carritos (x2,6 vs la semana previa) que casi no avanzan al envío.",
+          "action": "Probar el checkout completo en móvil (costos de envío, registro obligatorio) y contactar carritos abandonados por WhatsApp."
+        },
+        {
+          "tag": "critical",
+          "tagLabel": "Crítico",
+          "title": "Colombia se enfría y responde más lento",
+          "body": "Sesiones -35%, entrantes 41 → 32, respuestas 61 → 25, lapso medio ~23 min (vs ~14). 1 lead nuevo en Kommo; funnel 30d: 2 leads calientes con datos bancarios y 2 por entregar.",
+          "action": "Cerrar los 2 leads calientes y despachar los 2 pendientes esta semana; revisar por qué cayeron las respuestas en WhatsApp COL."
+        }
+      ],
+      "acciones": [
+        {
+          "title": "Poner UTMs y URL final ec.boufashion.com en los 6 ad sets de Meta",
+          "body": "1.204 link clicks vs 23 sesiones Paid Social: sin esto no hay ROAS medible de la campaña que acaba de arrancar.",
+          "owner": "Marketing / trafficker",
+          "timing": "Hoy"
+        },
+        {
+          "title": "Habilitar *.boufashion.com en la lista blanca de red",
+          "body": "Tercera semana sin ventas PrestaShop EC/COL en el dashboard.",
+          "owner": "Luis / admin de la organización",
+          "timing": "Hoy"
+        },
+        {
+          "title": "Recuperar carritos abandonados EC",
+          "body": "36 add_to_cart y 42 checkouts iniciados con 1 sola compra: revisar back-office y contactar por WhatsApp; probar checkout en móvil.",
+          "owner": "Equipo comercial EC",
+          "timing": "Mié 9/dic"
+        },
+        {
+          "title": "Cerrar leads calientes y entregas COL",
+          "body": "2 leads con datos bancarios y 2 por entregar en el funnel 30d; recuperar el ritmo de respuesta en WhatsApp (25 respuestas vs 61).",
+          "owner": "Equipo comercial COL",
+          "timing": "Esta semana"
+        },
+        {
+          "title": "Evaluar la pauta F1 Frío tras 7 días completos",
+          "body": "Revisar el lunes 14/dic con una semana entera: CPA, ROAS y link clicks por ad set; escalar los 2 ad sets de La Papaya Dada 18-40 si sostienen eficiencia.",
+          "owner": "Marketing",
+          "timing": "Lun 14/dic"
+        },
+        {
+          "title": "Mergear daily-log a main y corregir GA4 COL en la tarea diaria",
+          "body": "main de bou-dashboard-data sigue en 30/sep; ga4_*_col en 0 todos los días pese a 109 sesiones reales.",
+          "owner": "Luis",
+          "timing": "Esta semana"
+        }
+      ],
+      "notas_verificacion": [
+        "Semana: lun 30 nov a dom 6 dic 2026 (ISO W49); previa 23-29 nov.",
+        "daily-log.json leído de la rama claude/epic-galileo-uf6oln de getbou/bou-dashboard-data (commit 7/dic 23:10 UTC, la más reciente); main de ese repo termina el 30/sep. Sáb 5 y dom 6 parcial=true (solo corte de mañana).",
+        "PrestaShop: prestashop_* null los 7 días (301 → ec./co.boufashion.com; re-verificado 8/dic: el proxy rechaza la conexión). Ventas publicadas en 0 = SIN DATO, no cero real.",
+        "GA4 tráfico, eventos, canales y artículos vía Windsor.ai (propiedad 414923086), hostnames ec.boufashion.com (EC) y co.boufashion.com (COL). Usuarios = activos deduplicados de la semana en ambas semanas (por eso EC previa = 91 y no 99 como se publicó en W48). COL previa corregida con Windsor (168 sesiones / 102 usuarios / 1 compra 173.000 COP) — W48 había publicado 1 sesión.",
+        "Ingresos GA4 COL en COP (48.800) publicados en colombia.trafico.ga4_ingresos_cop; ga4_ingresos_usd COL = 0 para no mezclar monedas en el total USD del hero.",
+        "Meta Ads vía Windsor.ai (facebook, cuenta 877286016115641): vuelve a tener datos; gasto solo el 5 y 6/dic ($15,73 + $37,69). Semana previa en 0: Windsor sin filas antes del 5/dic. actions_omni_purchase null en todos los ad sets → 0 compras.",
+        "Kommo: mensajería = suma lun-dom de daily-log; lapso = promedio de los días con valor (EC 6 días, COL 4 días); backlog y funnel = snapshot del dom 6/dic (mañana): EC 9 / COL 2 (el cierre del vie 4 marcó 20 EC / 3 COL). canal_mix = suma lun-dom.",
+        "Contífico: 2 documentos BE por $5,86 (2 y 4/dic) vs 4 por $16,23 la previa. Matriz Ventas COL: 1 registro de 161.000 COP (01/dic) vs 1 de 190.000 COP (26/nov); no releída aparte.",
+        "Verificación visual de reporte-semanal.html pendiente de revisión manual por Luis (sin navegador en la ejecución cloud)."
       ]
     }
   ]
