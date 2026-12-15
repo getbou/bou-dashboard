@@ -6604,6 +6604,547 @@
         "Contífico: 2 documentos BE por $5,86 (2 y 4/dic) vs 4 por $16,23 la previa. Matriz Ventas COL: 1 registro de 161.000 COP (01/dic) vs 1 de 190.000 COP (26/nov); no releída aparte.",
         "Verificación visual de reporte-semanal.html pendiente de revisión manual por Luis (sin navegador en la ejecución cloud)."
       ]
+    },
+    {
+      "week_id": "2026-W50",
+      "week_start": "2026-12-07",
+      "week_end": "2026-12-13",
+      "week_start_prev": "2026-11-30",
+      "week_end_prev": "2026-12-06",
+      "generated_at": "2026-12-15",
+      "generated_note": "Semana completa (lunes 7 a domingo 13 dic) vs semana previa (30 nov-6 dic). Sáb 12 y dom 13 en daily-log solo traen corte de la mañana (parcial). Tráfico/eventos GA4 y Meta Ads tomados directo de Windsor.ai. Generado autónomamente en la nube el 15/dic. LIMITACIONES: PrestaShop sin dato los 7 días; GA4 COL sin ninguna fila (tracking caído); daily-log.json leído de la rama claude/epic-galileo-f3nxmn de getbou/bou-dashboard-data (main termina el 30/sep).",
+      "headline": "Ecuador vende como nunca en la web — <em>13 compras</em> — mientras Colombia desaparece de GA4",
+      "headline_html": "Semana del <em>7 al 13 de diciembre</em>.",
+      "subtitle": "Reporte ejecutivo Ecuador + Colombia + Meta Ads, semana 7-13 dic comparada con 30 nov-6 dic",
+      "resumen_lead": "Primera semana completa con pauta y la mejor semana web del año en Ecuador. ec.boufashion.com pasó de 255 a 475 sesiones (+86%) y de 1 a 13 compras, con $323,96 de ingresos GA4 — los CDs de Lolabúm (9 unidades) fueron el producto estrella sin tener pauta propia. Contífico lo confirma: 6 documentos por $305,88 (vs $5,86). Meta gastó $166,90 en 11 ad sets y se atribuye 4 compras / $123,97 (ROAS 0,74, CPA $41,73); las campañas F3 Ventas ATC se llevaron 3 de esas 4 compras, mientras los Video ThruPlay gastaron $34 sin vender y ya están pausados. El chat EC duplicó su volumen (209 mensajes entrantes vs 95) y se respondió rápido entre semana, pero el domingo quedaron 41 leads sin respuesta (vs 9). Colombia es la mancha: GA4 no registró ni una sesión en co.boufashion.com en toda la semana, aunque hubo 2 ventas web en la Matriz (380.000 COP) y más mensajes en Kommo — es una falla de medición, no de demanda. PrestaShop sigue ciego (4ª semana).",
+      "resumen_insights": [
+        {
+          "tag": "critical",
+          "tagLabel": "Crítico",
+          "title": "Colombia salió del radar de GA4",
+          "body": "0 sesiones, 0 eventos y 0 compras medidas en co.boufashion.com del 7 al 13/dic (vs 109 sesiones). Hay ventas reales (Matriz: 380.000 COP) y 46 mensajes en Kommo COL: el tag de GA4 se cayó. Sin arreglarlo, diciembre en COL queda sin medición web."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "La pauta vende, pero a pérdida según Meta",
+          "body": "$166,90 → 4 compras atribuidas ($123,97, ROAS 0,74). El F3 Ventas Frío ATC Papaya es el único con CPA sano ($14,19). La web total vendió $323,96 (ROAS combinado ~1,9x), así que el efecto real es mayor — pero faltan UTMs para demostrarlo (113 sesiones Paid Social vs 2.703 link clicks)."
+        },
+        {
+          "tag": "opportunity",
+          "tagLabel": "Oportunidad",
+          "title": "Navidad ya empezó en EC: hay que atender el chat",
+          "body": "13 compras web, 115 begin_checkout y 209 mensajes en Kommo EC. El backlog de 41 leads sin responder y 4 leads calientes con datos bancarios son ventas listas para cerrar; Lolabúm (9 CDs sin pauta) merece su propio ad set de ventas."
+        }
+      ],
+      "ecuador": {
+        "mensajeria": {
+          "entrantes": 209,
+          "salientes": 151,
+          "prev_entrantes": 95,
+          "prev_salientes": 111,
+          "lapso_mediana_s": 235,
+          "prev_lapso_mediana_s": 933
+        },
+        "kommo_backlog": 41,
+        "canal_mix": {
+          "WhatsApp": 188,
+          "Instagram DM": 172
+        },
+        "trafico": {
+          "ga4_usuarios": 311,
+          "ga4_sesiones": 475,
+          "ga4_ingresos_usd": 323.96,
+          "ga4_compras": 13,
+          "prev_ga4_usuarios": 187,
+          "prev_ga4_sesiones": 255,
+          "prev_ga4_ingresos_usd": 27.99,
+          "prev_ga4_compras": 1
+        },
+        "ventas": {
+          "prestashop_pedidos": 0,
+          "prestashop_total_usd": 0,
+          "prev_prestashop_pedidos": 0,
+          "prev_prestashop_total_usd": 0
+        },
+        "funnel_kommo": {
+          "total": 149,
+          "window_days": 30,
+          "leads_nuevos_kommo_api": 15,
+          "etapas": {
+            "Reacciones y Comentarios": 49,
+            "leads Tibios (interacción)": 38,
+            "Sorteos y concursos": 18,
+            "Colaboraciones": 15,
+            "Atendido por IA": 8,
+            "Leads ganados": 7,
+            "leads Calientes (datos bancarios)": 4,
+            "BOU SESSION": 2,
+            "R.Comentarios Revisados": 2,
+            "Leads perdidos": 2,
+            "Por entregar": 2,
+            "Transferido por IA": 1,
+            "CAMBIOS Y DEVOLUCIONES": 1
+          }
+        },
+        "alerta": {
+          "label": "Mejor semana web del año en EC: 13 compras y $323,96 en GA4",
+          "text": "ec.boufashion.com: 475 sesiones (+86% vs 255), 311 usuarios (+66%) y 13 compras por $323,96 (vs 1 por $27,99). Los CDs de Lolabúm (9 unidades, $135) fueron el producto estrella, seguidos de camisetas Papaya Dada / Don Medardo / LaTorre y el vinilo de Guanaco. Contífico confirma el salto: 6 documentos BE por $305,88 (vs 2 por $5,86). Kommo EC duplicó la conversación (209 mensajes entrantes vs 95) pero el backlog sin responder subió de 9 a 41. PrestaShop sigue sin lectura (4ª semana): 0 pedidos = SIN DATO."
+        },
+        "ga4_eventos": [
+          {
+            "event_name": "page_view",
+            "event_count": 1704
+          },
+          {
+            "event_name": "user_engagement",
+            "event_count": 1317
+          },
+          {
+            "event_name": "view_item_list",
+            "event_count": 730
+          },
+          {
+            "event_name": "session_start",
+            "event_count": 472
+          },
+          {
+            "event_name": "scroll",
+            "event_count": 395
+          },
+          {
+            "event_name": "view_item",
+            "event_count": 302
+          },
+          {
+            "event_name": "first_visit",
+            "event_count": 286
+          },
+          {
+            "event_name": "form_start",
+            "event_count": 181
+          }
+        ],
+        "ga4_eventos_nota": "ec.boufashion.com. page_view = páginas vistas (3,6 por sesión); user_engagement = tiempo activo en página; view_item_list = categorías/listados; session_start = sesiones; scroll = scroll al 90%; view_item = fichas de producto (302 vs 195); first_visit = usuarios nuevos (286 de 311, 92%); form_start = formularios iniciados (123 form_submit: login/registro/checkout).",
+        "ga4_eventos_clave": [
+          {
+            "event_name": "begin_checkout",
+            "event_count": 115
+          },
+          {
+            "event_name": "add_to_cart",
+            "event_count": 50
+          },
+          {
+            "event_name": "purchase",
+            "event_count": 13
+          }
+        ],
+        "ga4_eventos_clave_nota": "Embudo EC: 302 view_item → 50 add_to_cart → 10 view_cart → 115 begin_checkout → 15 add_shipping_info → 18 add_payment_info → 13 purchase. La conversión checkout→compra pasó de 1/42 (2%) a 13/115 (11%): el cuello de botella de envío mejoró mucho (2 → 15 add_shipping_info).",
+        "ga4_canales": [
+          {
+            "channel": "Organic Social",
+            "sessions": 167
+          },
+          {
+            "channel": "Paid Social",
+            "sessions": 113
+          },
+          {
+            "channel": "Direct",
+            "sessions": 87
+          },
+          {
+            "channel": "Organic Search",
+            "sessions": 77
+          },
+          {
+            "channel": "Referral",
+            "sessions": 28
+          },
+          {
+            "channel": "Unassigned",
+            "sessions": 3
+          }
+        ],
+        "ga4_articulos": [
+          {
+            "item_name": "CD Lolabúm – Phantasma",
+            "items_purchased": 6,
+            "item_revenue": 90
+          },
+          {
+            "item_name": "CD LolabúmEl Cielo 10 Años",
+            "items_purchased": 3,
+            "item_revenue": 45
+          },
+          {
+            "item_name": "Vinilo “Flor y Puñal” – GUANACO",
+            "items_purchased": 1,
+            "item_revenue": 35
+          },
+          {
+            "item_name": "Camiseta LaTorre - Jardín Secreto ⊹˙⋆༶ (Tamaño: S)",
+            "items_purchased": 1,
+            "item_revenue": 28
+          },
+          {
+            "item_name": "Camiseta Papaya Dada Regions Blanca (Tamaño: M - Color: Blanco)",
+            "items_purchased": 1,
+            "item_revenue": 27.99
+          },
+          {
+            "item_name": "Camiseta Papaya Dada Regions Blanca (Tamaño: XL - Color: Blanco)",
+            "items_purchased": 1,
+            "item_revenue": 27.99
+          },
+          {
+            "item_name": "Camiseta Don Medardo Regions Blanca (Tamaño: XL - Color: Blanco)",
+            "items_purchased": 1,
+            "item_revenue": 27.99
+          },
+          {
+            "item_name": "Medias Papaya Dada Regions Negras (Tamaño: 9_12 - Color: Negro)",
+            "items_purchased": 1,
+            "item_revenue": 6.99
+          }
+        ],
+        "ga4_articulos_nota": "15 unidades / $288,95 en artículos vs $323,96 de purchase_revenue (la diferencia, ~$35, probablemente es envío). Ninguna compra de prueba esta semana. El nombre 'CD LolabúmEl Cielo 10 Años' tiene un espacio faltante en el catálogo."
+      },
+      "colombia": {
+        "mensajeria": {
+          "entrantes": 46,
+          "salientes": 33,
+          "prev_entrantes": 32,
+          "prev_salientes": 25,
+          "lapso_mediana_s": 3222,
+          "prev_lapso_mediana_s": 1382
+        },
+        "kommo_backlog": 1,
+        "canal_mix": {
+          "WhatsApp": 79
+        },
+        "trafico": {
+          "ga4_usuarios": 0,
+          "ga4_sesiones": 0,
+          "ga4_ingresos_usd": 0,
+          "ga4_ingresos_cop": 0,
+          "ga4_compras": 0,
+          "prev_ga4_usuarios": 65,
+          "prev_ga4_sesiones": 109,
+          "prev_ga4_ingresos_usd": 0,
+          "prev_ga4_ingresos_cop": 48800,
+          "prev_ga4_compras": 1
+        },
+        "ventas": {
+          "prestashop_pedidos": 0,
+          "prestashop_total_cop": 0,
+          "prev_prestashop_pedidos": 0,
+          "prev_prestashop_total_cop": 0,
+          "matriz_total_cop": 380000,
+          "matriz_registros": 2,
+          "prev_matriz_total_cop": 161000,
+          "prev_matriz_registros": 1
+        },
+        "funnel_kommo": {
+          "total": 13,
+          "window_days": 30,
+          "leads_nuevos_kommo_api": 2,
+          "etapas": {
+            "leads Tibios (interacción)": 5,
+            "Por entregar": 5,
+            "Ventas Exitosas": 3
+          }
+        },
+        "alerta": {
+          "label": "GA4 Colombia en CERO toda la semana — tracking caído, no caída de demanda",
+          "text": "Windsor.ai no devuelve ninguna fila con hostname co.boufashion.com del 7 al 13/dic (la semana previa tuvo 109 sesiones y 1 compra). Al mismo tiempo la Matriz COL registra 2 ventas web el 9/dic por 380.000 COP y Kommo COL recibió 46 mensajes (vs 32): hay actividad real que GA4 no está midiendo. Probable: etiqueta GA4 removida/rota en co.boufashion.com o cambio de dominio/stream. Lapso de respuesta COL subió a ~54 min (vs ~23)."
+        },
+        "ga4_eventos": [],
+        "ga4_eventos_nota": "Sin eventos GA4 para co.boufashion.com en la semana (0 filas en Windsor.ai). Ver alerta de tracking.",
+        "ga4_eventos_clave": [],
+        "ga4_eventos_clave_nota": "Sin datos: el tracking GA4 de COL no registró eventos del 7 al 13/dic.",
+        "ga4_canales": [],
+        "ga4_articulos": [],
+        "ga4_articulos_nota": "Sin datos GA4 COL esta semana. Matriz COL (registro manual): 2 ventas web el 9/dic por 380.000 COP."
+      },
+      "ads": {
+        "meta_spend_usd": 166.9,
+        "meta_compras": 4,
+        "meta_ingresos_usd": 123.97,
+        "meta_roas": 0.74,
+        "meta_cpa_usd": 41.73,
+        "meta_impresiones": 187233,
+        "meta_alcance": 131737,
+        "meta_clics": 4376,
+        "meta_link_clics": 2703,
+        "meta_ctr": 2.34,
+        "meta_frecuencia": 1.42,
+        "prev_meta_spend_usd": 53.42,
+        "prev_meta_compras": 0,
+        "prev_meta_ingresos_usd": 0,
+        "prev_meta_roas": 0.0,
+        "prev_meta_cpa_usd": null,
+        "prev_meta_impresiones": 68202,
+        "prev_meta_alcance": 59364,
+        "prev_meta_clics": 3004,
+        "prev_meta_link_clics": 1204,
+        "prev_meta_ctr": 4.4,
+        "prev_meta_frecuencia": 1.15,
+        "eficiencia": {
+          "ctr": 2.34,
+          "cpm": 0.89,
+          "cpc": 0.038,
+          "freq_max": 3.69,
+          "freq_max_adset": "V | R Video viewers 14d + Web 180d | EC 18-55 | ATC (La Papaya Dada · F3 Remarketing ATC)",
+          "cpa": 41.73,
+          "note": "Primera semana completa de pauta: $166,90 en 11 ad sets (F1 Frío, F2 Remarketing y F3 Ventas ATC). CPM $0,89 y CPC $0,038 siguen muy baratos; costo por link click $0,062. Frecuencia máx 3,69x en Remarketing ATC Papaya (ya pausado) y 3,21x en Remarketing ATC Don Medardo (activo): por debajo del umbral de fatiga (5x) pero subiendo rápido por audiencias chicas (4-5 mil personas). CPA Meta $41,73 con ticket medio de $31 → ROAS Meta 0,74."
+        },
+        "ad_sets": [
+          {
+            "adset_name": "V | Cumbia + Musica latina | EC 18-40 | ATC",
+            "campaign_name": "EC | La Papaya Dada | F3 Ventas | Frio ATC",
+            "status": "ACTIVE",
+            "spend": 28.37,
+            "impressions": 20353,
+            "reach": 8523,
+            "frequency": 2.388,
+            "clicks": 432,
+            "link_clicks": 211,
+            "purchases": 2
+          },
+          {
+            "adset_name": "V | R Video viewers 14d + Web 180d | EC 18-55 | ATC",
+            "campaign_name": "EC | La Papaya Dada | F3 Ventas | Remarketing ATC",
+            "status": "PAUSED",
+            "spend": 25.08,
+            "impressions": 14848,
+            "reach": 4025,
+            "frequency": 3.6889,
+            "clicks": 175,
+            "link_clicks": 107,
+            "purchases": 0
+          },
+          {
+            "adset_name": "V | R Video viewers 14d + Web 180d | EC 18-55 | ATC",
+            "campaign_name": "EC | Don Medardo | F3 Ventas | Remarketing ATC",
+            "status": "ACTIVE",
+            "spend": 22.87,
+            "impressions": 17607,
+            "reach": 5490,
+            "frequency": 3.2071,
+            "clicks": 314,
+            "link_clicks": 233,
+            "purchases": 1
+          },
+          {
+            "adset_name": "C | Video ThruPlay | EC 18-55",
+            "campaign_name": "EC | Don Medardo | F1 Frio | Video ThruPlay",
+            "status": "PAUSED",
+            "spend": 19.45,
+            "impressions": 37231,
+            "reach": 30339,
+            "frequency": 1.2272,
+            "clicks": 764,
+            "link_clicks": 202,
+            "purchases": 0
+          },
+          {
+            "adset_name": "C | Video ThruPlay | EC 18-40",
+            "campaign_name": "EC | La Papaya Dada | F1 Frio | Video ThruPlay",
+            "status": "PAUSED",
+            "spend": 14.62,
+            "impressions": 24916,
+            "reach": 18605,
+            "frequency": 1.3392,
+            "clicks": 133,
+            "link_clicks": 110,
+            "purchases": 0
+          },
+          {
+            "adset_name": "B | Amplio | EC 18-40",
+            "campaign_name": "EC | La Papaya Dada | F1 Frio | Trafico",
+            "status": "PAUSED",
+            "spend": 14.32,
+            "impressions": 20636,
+            "reach": 17518,
+            "frequency": 1.178,
+            "clicks": 585,
+            "link_clicks": 508,
+            "purchases": 0
+          },
+          {
+            "adset_name": "A | Intereses Cumbia + Musica latina | EC 18-40",
+            "campaign_name": "EC | La Papaya Dada | F1 Frio | Trafico",
+            "status": "PAUSED",
+            "spend": 14.28,
+            "impressions": 19305,
+            "reach": 16923,
+            "frequency": 1.1408,
+            "clicks": 596,
+            "link_clicks": 504,
+            "purchases": 1
+          },
+          {
+            "adset_name": "B | Amplio | EC 18-55",
+            "campaign_name": "EC | Don Medardo | F1 Frio | Trafico",
+            "status": "ACTIVE",
+            "spend": 7.64,
+            "impressions": 8985,
+            "reach": 8247,
+            "frequency": 1.0895,
+            "clicks": 500,
+            "link_clicks": 265,
+            "purchases": 0
+          },
+          {
+            "adset_name": "A | Intereses Cumbia | EC 18-55",
+            "campaign_name": "EC | Don Medardo | F1 Frio | Trafico",
+            "status": "ACTIVE",
+            "spend": 7.12,
+            "impressions": 8189,
+            "reach": 7667,
+            "frequency": 1.0681,
+            "clicks": 508,
+            "link_clicks": 252,
+            "purchases": 0
+          },
+          {
+            "adset_name": "R | Video viewers 14d + Web 180d | EC 18-55",
+            "campaign_name": "EC | Don Medardo | F2 Remarketing | Trafico",
+            "status": "ACTIVE",
+            "spend": 6.93,
+            "impressions": 7477,
+            "reach": 6992,
+            "frequency": 1.0694,
+            "clicks": 160,
+            "link_clicks": 134,
+            "purchases": 0
+          },
+          {
+            "adset_name": "R | Video viewers 14d + Web 180d | EC 18-55",
+            "campaign_name": "EC | La Papaya Dada | F2 Remarketing | Trafico",
+            "status": "ACTIVE",
+            "spend": 6.22,
+            "impressions": 7686,
+            "reach": 7408,
+            "frequency": 1.0375,
+            "clicks": 209,
+            "link_clicks": 177,
+            "purchases": 0
+          }
+        ],
+        "nota": "Meta Ads vía Windsor.ai (cuenta 877286016115641), 7-13 dic. 4 compras / $123,97 atribuidas por Meta: 1 en F1 Tráfico Papaya (lun 7, $55,98), 2 en F3 Ventas Frío ATC Papaya ($35) y 1 en F3 Remarketing ATC Don Medardo ($32,99). 5 de 11 ad sets quedaron PAUSED a fin de semana (los 2 Video ThruPlay, 2 Tráfico Papaya y Remarketing ATC Papaya). Semana previa = valores publicados en W49 (solo 5-6 dic)."
+      },
+      "hallazgos_tecnicos": [
+        {
+          "tag": "critical",
+          "tagLabel": "Crítico",
+          "title": "GA4 Colombia dejó de registrar datos (0 sesiones, 7-13 dic)",
+          "body": "Windsor.ai (propiedad 414923086) no devuelve filas para co.boufashion.com en toda la semana; W49 tuvo 109 sesiones. La tarea diaria también marcó 'co.* sin filas' cada día. Hay ventas reales en la Matriz COL (380.000 COP el 9/dic) y 46 mensajes en Kommo COL, así que es una falla de medición.",
+          "action": "Revisar en GA4 Tiempo real / Tag Assistant si co.boufashion.com sigue enviando hits (etiqueta del tema PrestaShop, ID de medición y filtro de hostname); corregir antes de cerrar diciembre."
+        },
+        {
+          "tag": "critical",
+          "tagLabel": "Crítico",
+          "title": "PrestaShop EC/COL sin lectura (4ª semana)",
+          "body": "bouentertainment.com/api y co.bouentertainment.com/api siguen respondiendo 301 → ec./co.boufashion.com, dominio fuera de la lista blanca de red del entorno. prestashop_* null los 7 días. GA4 EC (13 compras) y Contífico (6 documentos) son hoy la única referencia de ventas web.",
+          "action": "Agregar ec.boufashion.com y co.boufashion.com a la lista blanca de red de la organización y actualizar la URL base del webservice en las tareas diaria/cierre."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "daily-log.json sigue sin llegar a main (main termina el 30/sep)",
+          "body": "Las corridas diarias/cierre publican en ramas claude/* sin PR mergeado. Esta corrida leyó la rama claude/epic-galileo-f3nxmn (cierre 14/dic). Además GA4 en daily-log subestima: suma 3 compras / $97,97 para EC vs 13 / $323,96 en Windsor para la semana completa (los cortes de mañana no se re-procesan).",
+          "action": "Consolidar la rama más reciente en main de bou-dashboard-data y revisar por qué las tareas diarias no mergean su PR."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "Paid Social sigue sub-medido en GA4",
+          "body": "Meta reporta 2.703 link clicks; GA4 EC ve 113 sesiones Paid Social (~4%, mejor que el ~2% de W49). Parte del tráfico pagado probablemente cae en Direct/Unassigned por falta de UTMs o se pierde en el redirect bouentertainment → boufashion.",
+          "action": "Agregar UTMs (utm_source=facebook&utm_medium=paid_social&utm_campaign={{campaign.name}}) y URL final ec.boufashion.com en todos los anuncios."
+        }
+      ],
+      "hallazgos_ventas": [
+        {
+          "tag": "opportunity",
+          "tagLabel": "Oportunidad",
+          "title": "Lolabúm vende solo: 9 CDs en una semana",
+          "body": "CD Phantasma (6) y El Cielo 10 Años (3) suman $135, el 47% del revenue de artículos de la semana, sin pauta propia (toda la pauta fue Papaya Dada y Don Medardo).",
+          "action": "Probar un ad set F3 Ventas para Lolabúm con el mismo público ATC y destacar los CDs en home/Instagram antes de Navidad."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "ROAS Meta 0,74 con CPA $41,73 sobre un ticket de ~$31",
+          "body": "$166,90 de gasto → 4 compras / $123,97 atribuidas por Meta. Los ad sets F3 Ventas (ATC) concentran $76,32 (46%) y 3 de las 4 compras; los F1 Video ThruPlay gastaron $34,07 sin compras y ya están pausados. Ojo: GA4 ve 13 compras / $323,96 en la web (ROAS combinado ~1,9x), así que la pauta probablemente empuja más de lo que Meta se atribuye.",
+          "action": "Mover presupuesto de F1 Frío a F3 Ventas Frío ATC Papaya (mejor CPA: $14,19) y vigilar CPA semanal."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "Remarketing ATC con frecuencia 3,2-3,7x en audiencias de 4-5 mil",
+          "body": "Remarketing ATC Papaya llegó a 3,69x ($25,08, 0 compras) y ya está pausado; Remarketing ATC Don Medardo va en 3,21x ($22,87, 1 compra) y sigue activo. A este ritmo pasa 5x en ~1 semana.",
+          "action": "Rotar creativos en Remarketing ATC Don Medardo o ampliar la ventana (Web 180d + IG engagers) antes de que llegue a 5x."
+        },
+        {
+          "tag": "critical",
+          "tagLabel": "Crítico",
+          "title": "Kommo EC: el doble de mensajes y backlog de 9 a 41",
+          "body": "209 mensajes entrantes (vs 95), 151 salientes (vs 111). El lapso medio de respuesta bajó a ~4 min en días hábiles, pero el backlog sin responder del domingo 13 es 41 leads EC (vs 9) — el fin de semana nadie contesta (1 entrante y 0 salientes sáb/dom). 4 leads calientes con datos bancarios en el funnel 30d.",
+          "action": "Vaciar el backlog EC el lunes y definir guardia de chat sáb/dom en temporada navideña."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "Colombia: más conversaciones, respuesta más lenta",
+          "body": "Kommo COL 46 entrantes (vs 32) y 33 salientes (vs 25), pero lapso medio ~54 min (vs ~23). Funnel 30d COL: 5 'Por entregar' (vs 2) y 3 ventas exitosas. Matriz COL: 380.000 COP (vs 161.000).",
+          "action": "Confirmar despacho de los 5 pedidos 'Por entregar' COL y bajar el lapso de respuesta a <30 min."
+        }
+      ],
+      "acciones": [
+        {
+          "title": "Vaciar backlog Kommo EC (41 leads sin responder) y cerrar los 4 leads calientes",
+          "body": "Prioridad en temporada: cada lead caliente con datos bancarios es venta casi cerrada. Definir quién cubre chat sáb/dom hasta fin de año.",
+          "owner": "Equipo comercial EC",
+          "timing": "Hoy"
+        },
+        {
+          "title": "Revisar el tag de GA4 en co.boufashion.com",
+          "body": "0 sesiones medidas en COL toda la semana pese a ventas reales; sin esto no hay lectura de COL en diciembre.",
+          "owner": "Web / Luis",
+          "timing": "Esta semana (antes del jueves)"
+        },
+        {
+          "title": "Reasignar pauta hacia F3 Ventas y probar Lolabúm",
+          "body": "F3 Frío ATC Papaya: $28,37 → 2 compras (CPA $14,19). Subir ahí el presupuesto liberado por los Video ThruPlay pausados y abrir un ad set de CDs Lolabúm.",
+          "owner": "Marketing / trafficker",
+          "timing": "Esta semana"
+        },
+        {
+          "title": "UTMs en todos los anuncios de Meta",
+          "body": "2.703 link clicks vs 113 sesiones Paid Social: sin UTMs no se puede medir el ROAS real de la pauta.",
+          "owner": "Marketing / trafficker",
+          "timing": "Esta semana"
+        },
+        {
+          "title": "Lista blanca ec./co.boufashion.com y merge de daily-log a main",
+          "body": "Recupera PrestaShop (4 semanas sin dato) y deja de depender de ramas claude/* para el histórico diario.",
+          "owner": "Luis / admin de la organización",
+          "timing": "Esta semana"
+        }
+      ],
+      "notas_verificacion": [
+        "Semana: lun 7 a dom 13 dic 2026 (ISO W50); previa 30 nov-6 dic (valores publicados en W49).",
+        "daily-log.json leído de la rama claude/epic-galileo-f3nxmn de getbou/bou-dashboard-data (cierre 14/dic 23:11 UTC, la más reciente); main de ese repo sigue en el 30/sep. Sáb 12 y dom 13 parcial=true (solo corte de mañana).",
+        "GA4 tráfico, eventos, canales y artículos vía Windsor.ai (propiedad 414923086). EC = ec.boufashion.com (usuarios = activos deduplicados de la semana). COL: 0 filas para co.boufashion.com → publicado en 0 = SIN DATO (tracking), no cero real. daily-log suma solo 3 compras / $97,97 EC vs 13 / $323,96 en Windsor para la semana: se usa Windsor.",
+        "PrestaShop: prestashop_* null los 7 días (301 → ec./co.boufashion.com, fuera de la lista blanca). Ventas PrestaShop publicadas en 0 = SIN DATO.",
+        "Meta Ads vía Windsor.ai (facebook, cuenta 877286016115641): 11 ad sets, $166,90, 4 compras / $123,97. Frecuencia ponderada = impresiones/alcance sumados (1,42; el alcance por ad set no es aditivo, así que es aproximada). meta_ctr = clics totales/impresiones. Previa = W49 publicada ($53,42, solo 5-6 dic); daily-log tenía $11,32 para esa semana (solo dom 6).",
+        "Kommo: mensajería = suma lun-dom de daily-log; lapso = promedio de días con valor (EC 5 días: 235 s, sesgado por 940 s del vie 11; COL 4 días: 3.222 s); backlog y funnel = snapshot del dom 13/dic (mañana): EC 41 / COL 1. Leads nuevos = suma kommo_leads (EC 15, COL 2). canal_mix = suma lun-dom.",
+        "Contífico: 6 documentos BE por $305,88 (8, 10 y 11/dic) vs 2 por $5,86 la previa. Matriz Ventas COL (vía daily-log): 2 registros web del 9/dic por 380.000 COP vs 1 de 161.000 COP; no releída aparte.",
+        "Verificación visual de reporte-semanal.html pendiente de revisión manual por Luis (sin navegador en la ejecución cloud)."
+      ]
     }
   ]
 }
