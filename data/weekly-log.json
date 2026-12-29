@@ -2,7 +2,7 @@
   "meta": {
     "descripcion": "Histórico semanal ejecutivo BOU Entertainment (Ecuador + Colombia + Meta Ads). Una entrada por semana, generada cada martes a partir de data/daily-log.json, Kommo API y Windsor.ai.",
     "fuente": "data/daily-log.json (agregado por semana) + Kommo API v4 (funnel, conteo por leads creados en la semana) + Windsor.ai (Meta Ads + GA4)",
-    "ultima_actualizacion": "2026-12-22"
+    "ultima_actualizacion": "2026-12-29"
   },
   "weeks": [
     {
@@ -7735,6 +7735,632 @@
         "Leads nuevos: conteo directo en la API de Kommo por fecha de creación, días completos (EC 487, COL 4; previa EC 83, COL 3). W50 publicó 15 y 2 porque sumó los cortes del daily-log, que esta semana darían 123 y 3; no comparar 487 contra 15.",
         "Contífico (daily-log): 47 documentos por $2.001,21. Matriz COL: 551.000 COP / 4 registros del campo diario del 16/dic más 190.000 COP / 1 registro del 18/dic, cargado después del cierre y tomado de la nota del corte del 19/dic. No se releyó la hoja; puede haber cargas posteriores.",
         "Verificación visual de reporte-semanal.html hecha en una copia local de la página con estos datos; la página publicada queda pendiente de revisión manual por Luis. Los gráficos no se pudieron comprobar (librería externa bloqueada). La frase fija de la página «Colombia sigue siendo el mercado de mayor volumen» no corresponde a los datos (121 usuarios vs 1.080 en EC): es texto del HTML, que esta tarea no edita."
+      ]
+    },
+    {
+      "week_id": "2026-W52",
+      "week_start": "2026-12-21",
+      "week_end": "2026-12-27",
+      "week_start_prev": "2026-12-14",
+      "week_end_prev": "2026-12-20",
+      "generated_at": "2026-12-29",
+      "generated_note": "Semana completa (lunes 21 a domingo 27 dic) vs semana previa (14-20 dic). GA4 y Meta Ads tomados directo de Windsor.ai, semana completa. Kommo mensajería y Contífico vienen de daily-log: lun-vie con corte a las 18:00, sáb 26 y dom 27 solo con el corte de la mañana. LIMITACIONES: PrestaShop sin dato los 7 días; daily-log.json leído de la rama claude/epic-galileo-2gji1z de getbou/bou-dashboard-data (main termina el 30/sep). Generado autónomamente en la nube el 29/dic.",
+      "headline": "La pauta volvió y subió el tráfico 57%, pero Ecuador vendió menos: <em>32 compras, $2.335</em>",
+      "headline_html": "Semana del <em>21 al 27 de diciembre</em>.",
+      "subtitle": "Reporte ejecutivo Ecuador + Colombia + Meta Ads, semana 21-27 dic comparada con 14-20 dic",
+      "resumen_lead": "En la semana de Navidad la web de Ecuador recibió 2.766 sesiones (vs 1.764), pero cerró 32 compras por $2.335,38 (vs 52 por $3.100,34). De cada 100 sesiones compraron 1,2, contra 2,9 la semana previa. Casi todo el tráfico nuevo vino de Meta (1.309 sesiones de Paid Social, vs 12), que gastó $335,14 y se atribuye 7 compras por $584 (ROAS 1,74). El ticket medio subió a $72,98 (vs $59,62) por las chaquetas de cuero: 7 unidades, $1.100. El martes 22 concentró 13 compras y $1.072,39; el miércoles 23 no registró ninguna pese a 369 sesiones. En Kommo, el funnel de 30 días tiene 54 leads calientes (vs 21) y 34 chats sin leer. Colombia bajó a la mitad: 88 sesiones (vs 175) y 1 compra por 202.000 COP.",
+      "resumen_insights": [
+        {
+          "tag": "critical",
+          "tagLabel": "Crítico",
+          "title": "54 leads calientes sin cerrar en Ecuador",
+          "body": "El funnel de 30 días pasó de 21 a 54 leads en «datos bancarios», con 14 más por facturar y 32 por entregar. El domingo en la mañana había 34 chats sin leer. La respuesta promedio fue de ~29 min (vs ~36)."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "Más tráfico, menos compras",
+          "body": "Las sesiones subieron 57% y las compras bajaron 38%. El miércoles 23 GA4 registró 0 compras con 369 sesiones; no se conoce la causa. Conviene descartar una falla del checkout o de la medición."
+        },
+        {
+          "tag": "opportunity",
+          "tagLabel": "Oportunidad",
+          "title": "Las chaquetas de $150 ya son casi la mitad de la venta web",
+          "body": "7 chaquetas por $1.100: 4 de la -593 Lolabúm, 2 Legado y 1 Valdivia. La campaña BOU Black dio ROAS 3,70, la mejor de la cuenta, aunque desde el 26 no registra compras."
+        }
+      ],
+      "ecuador": {
+        "mensajeria": {
+          "entrantes": 801,
+          "salientes": 515,
+          "prev_entrantes": 757,
+          "prev_salientes": 993,
+          "lapso_mediana_s": 1720,
+          "prev_lapso_mediana_s": 2171
+        },
+        "kommo_backlog": 34,
+        "canal_mix": {
+          "Instagram DM": 690,
+          "WhatsApp": 626
+        },
+        "trafico": {
+          "ga4_usuarios": 1857,
+          "ga4_sesiones": 2766,
+          "ga4_ingresos_usd": 2335.38,
+          "ga4_compras": 32,
+          "prev_ga4_usuarios": 1080,
+          "prev_ga4_sesiones": 1764,
+          "prev_ga4_ingresos_usd": 3100.34,
+          "prev_ga4_compras": 52
+        },
+        "ventas": {
+          "prestashop_pedidos": 0,
+          "prestashop_total_usd": 0,
+          "prev_prestashop_pedidos": 0,
+          "prev_prestashop_total_usd": 0
+        },
+        "funnel_kommo": {
+          "total": 816,
+          "window_days": 30,
+          "leads_nuevos_kommo_api": 210,
+          "etapas": {
+            "leads Tibios (interacción)": 298,
+            "Reacciones y Comentarios": 289,
+            "Leads ganados": 64,
+            "leads Calientes (datos bancarios)": 54,
+            "Por entregar": 32,
+            "Colaboraciones": 22,
+            "Atendido por IA": 19,
+            "Por registrar y FACTURAR": 14,
+            "Contacto inicial": 6,
+            "Falta stock": 4,
+            "Sorteos y concursos": 3,
+            "CAMBIOS Y DEVOLUCIONES": 3,
+            "Transferido por IA": 2,
+            "BOU SESSION": 2,
+            "Leads perdidos": 1,
+            "Servicios Adicionales": 1,
+            "SPAM": 1,
+            "Nueva consulta": 1
+          }
+        },
+        "alerta": {
+          "label": "32 compras y $2.335,38 en la web de Ecuador (vs 52 y $3.100,34)",
+          "text": "ec.boufashion.com: 2.766 sesiones (+57%), 1.857 usuarios (+72%). Mejores días: martes 22 (13 compras, $1.072,39) y jueves 24 (6 compras, $450). Contífico: 41 documentos por $2.129,29 (vs 47 por $2.001,21). Leads nuevos en Kommo: 210 (vs 487). PrestaShop sigue sin lectura: 0 pedidos = SIN DATO."
+        },
+        "ga4_eventos": [
+          {
+            "event_name": "page_view",
+            "event_count": 10345
+          },
+          {
+            "event_name": "user_engagement",
+            "event_count": 7970
+          },
+          {
+            "event_name": "view_item_list",
+            "event_count": 4172
+          },
+          {
+            "event_name": "view_item",
+            "event_count": 2825
+          },
+          {
+            "event_name": "session_start",
+            "event_count": 2764
+          },
+          {
+            "event_name": "scroll",
+            "event_count": 2106
+          },
+          {
+            "event_name": "first_visit",
+            "event_count": 1662
+          },
+          {
+            "event_name": "form_start",
+            "event_count": 952
+          }
+        ],
+        "ga4_eventos_nota": "ec.boufashion.com. page_view = páginas vistas (3,7 por sesión, vs 5,3); user_engagement = tiempo activo en página; view_item_list = categorías/listados; view_item = fichas de producto (2.825 vs 1.959); session_start = sesiones; scroll = scroll al 90%; first_visit = primeras visitas (1.662 vs 971); form_start = formularios iniciados (login, registro, checkout).",
+        "ga4_eventos_clave": [
+          {
+            "event_name": "begin_checkout",
+            "event_count": 379
+          },
+          {
+            "event_name": "add_to_cart",
+            "event_count": 178
+          },
+          {
+            "event_name": "purchase",
+            "event_count": 32
+          }
+        ],
+        "ga4_eventos_clave_nota": "Embudo EC (conteo de eventos, no de personas): 2.825 view_item → 178 add_to_cart → 379 begin_checkout → 55 add_shipping_info → 67 add_payment_info → 32 purchase. Compras por sesión: 1,2% (vs 2,9%). Compras por begin_checkout: 8,4% (vs 9,4%). add_to_cart por view_item: 6,3% (vs 11,8%): la mayor caída está entre ver el producto y agregarlo al carrito.",
+        "ga4_canales": [
+          {
+            "channel": "Paid Social",
+            "sessions": 1309
+          },
+          {
+            "channel": "Organic Social",
+            "sessions": 787
+          },
+          {
+            "channel": "Direct",
+            "sessions": 373
+          },
+          {
+            "channel": "Organic Search",
+            "sessions": 254
+          },
+          {
+            "channel": "Referral",
+            "sessions": 30
+          },
+          {
+            "channel": "Unassigned",
+            "sessions": 9
+          }
+        ],
+        "ga4_articulos": [
+          {
+            "item_name": "Chaqueta -593 Edición Especial – Lolabúm x BOU",
+            "items_purchased": 4,
+            "item_revenue": 650
+          },
+          {
+            "item_name": "Buzo Fleece BOU x Pino Supay – UMBRAL (Negro)",
+            "items_purchased": 7,
+            "item_revenue": 350
+          },
+          {
+            "item_name": "Chaqueta BOU Black – Legado",
+            "items_purchased": 2,
+            "item_revenue": 300
+          },
+          {
+            "item_name": "Buzo BOU x Pino Supay – Navidarks Amarillo",
+            "items_purchased": 4,
+            "item_revenue": 220
+          },
+          {
+            "item_name": "Chaqueta VALDIVIA BLACK Edición Especial",
+            "items_purchased": 1,
+            "item_revenue": 150
+          },
+          {
+            "item_name": "Buzo Fleece BOU x Pino Supay – RITUAL (Negro)",
+            "items_purchased": 3,
+            "item_revenue": 150
+          },
+          {
+            "item_name": "Guayabera BOU x Pino Supay – Símbolo (Negro)",
+            "items_purchased": 2,
+            "item_revenue": 130
+          },
+          {
+            "item_name": "CD Lolabúm – Phantasma",
+            "items_purchased": 6,
+            "item_revenue": 90
+          },
+          {
+            "item_name": "Buzo Fleece BOU x Pino Supay – ORIGEN (Rosa)",
+            "items_purchased": 1,
+            "item_revenue": 50
+          },
+          {
+            "item_name": "Pantalón BOU Acid – Baby Blue",
+            "items_purchased": 1,
+            "item_revenue": 40
+          },
+          {
+            "item_name": "Pañuelo BOU x Pino Supay – Trama (Rosa)",
+            "items_purchased": 3,
+            "item_revenue": 39
+          },
+          {
+            "item_name": "CD LolabúmEl Cielo 10 Años",
+            "items_purchased": 2,
+            "item_revenue": 30
+          },
+          {
+            "item_name": "Camiseta BOU Sexy Fit – Vino",
+            "items_purchased": 1,
+            "item_revenue": 30
+          },
+          {
+            "item_name": "Camiseta Papaya Dada Regions Blanca",
+            "items_purchased": 1,
+            "item_revenue": 27.99
+          },
+          {
+            "item_name": "Camiseta Quito Baila",
+            "items_purchased": 1,
+            "item_revenue": 23.39
+          },
+          {
+            "item_name": "Gorra BOU x Pino Supay – Calavera",
+            "items_purchased": 1,
+            "item_revenue": 22
+          },
+          {
+            "item_name": "Pañuelo BOU x Pino Supay – Trama (Negra)",
+            "items_purchased": 1,
+            "item_revenue": 13
+          }
+        ],
+        "ga4_articulos_nota": "41 unidades / $2.315,38 en artículos vs $2.335,38 de ingresos de compra (la diferencia puede ser envío o descuentos). Tallas agrupadas. Chaquetas de cuero: 7 / $1.100. BOU x Pino Supay: 22 / $974 (vs 42 / $2.059). CDs Lolabúm: 8 / $120."
+      },
+      "colombia": {
+        "mensajeria": {
+          "entrantes": 19,
+          "salientes": 12,
+          "prev_entrantes": 37,
+          "prev_salientes": 40,
+          "lapso_mediana_s": 3423,
+          "prev_lapso_mediana_s": 898
+        },
+        "kommo_backlog": 4,
+        "canal_mix": {
+          "WhatsApp": 27,
+          "Instagram DM": 4
+        },
+        "trafico": {
+          "ga4_usuarios": 62,
+          "ga4_sesiones": 88,
+          "ga4_ingresos_usd": 0,
+          "ga4_ingresos_cop": 202000,
+          "ga4_compras": 1,
+          "prev_ga4_usuarios": 121,
+          "prev_ga4_sesiones": 175,
+          "prev_ga4_ingresos_usd": 0,
+          "prev_ga4_ingresos_cop": 578250,
+          "prev_ga4_compras": 2
+        },
+        "ventas": {
+          "prestashop_pedidos": 0,
+          "prestashop_total_cop": 0,
+          "prev_prestashop_pedidos": 0,
+          "prev_prestashop_total_cop": 0,
+          "matriz_total_cop": 190000,
+          "matriz_registros": 1,
+          "prev_matriz_total_cop": 741000,
+          "prev_matriz_registros": 5
+        },
+        "funnel_kommo": {
+          "total": 12,
+          "window_days": 30,
+          "leads_nuevos_kommo_api": 4,
+          "etapas": {
+            "Ventas Exitosas": 5,
+            "leads Tibios (interacción)": 4,
+            "leads Calientes (datos bancarios)": 2,
+            "Por entregar": 1
+          }
+        },
+        "alerta": {
+          "label": "Colombia bajó a la mitad en tráfico y tuvo 1 compra",
+          "text": "co.boufashion.com: 88 sesiones (vs 175), 62 usuarios (vs 121) y 1 compra por 202.000 COP el lunes 21 (vs 2 por 578.250). La Matriz tiene 1 registro web por 190.000 COP (vs 741.000 en 5). El ingreso en USD aparece en 0 porque GA4 COL reporta en pesos."
+        },
+        "ga4_eventos": [
+          {
+            "event_name": "page_view",
+            "event_count": 505
+          },
+          {
+            "event_name": "user_engagement",
+            "event_count": 339
+          },
+          {
+            "event_name": "view_item_list",
+            "event_count": 157
+          },
+          {
+            "event_name": "view_item",
+            "event_count": 126
+          },
+          {
+            "event_name": "session_start",
+            "event_count": 88
+          },
+          {
+            "event_name": "scroll",
+            "event_count": 68
+          },
+          {
+            "event_name": "form_start",
+            "event_count": 54
+          },
+          {
+            "event_name": "first_visit",
+            "event_count": 41
+          }
+        ],
+        "ga4_eventos_nota": "co.boufashion.com (propiedad 559350153). page_view = páginas vistas (5,7 por sesión, vs 4,0); user_engagement = tiempo activo; view_item_list = listados; view_item = fichas de producto; session_start = sesiones; scroll = scroll al 90%; form_start = formularios iniciados; first_visit = primeras visitas (41 vs 87).",
+        "ga4_eventos_clave": [
+          {
+            "event_name": "purchase",
+            "event_count": 1
+          }
+        ],
+        "ga4_eventos_clave_nota": "En la propiedad de Colombia solo purchase está marcado como evento clave. Embudo de referencia: 126 view_item → 17 add_to_cart → 32 begin_checkout → 3 add_shipping_info → 1 add_payment_info → 1 purchase.",
+        "ga4_canales": [
+          {
+            "channel": "Organic Social",
+            "sessions": 37
+          },
+          {
+            "channel": "Organic Search",
+            "sessions": 19
+          },
+          {
+            "channel": "Direct",
+            "sessions": 18
+          },
+          {
+            "channel": "Referral",
+            "sessions": 11
+          },
+          {
+            "channel": "AI Assistant",
+            "sessions": 3
+          }
+        ],
+        "ga4_articulos": [
+          {
+            "item_name": "LA PIEL CRUDO MEANS RAW (Tamaño: L)",
+            "items_purchased": 1,
+            "item_revenue": 190000
+          }
+        ],
+        "ga4_articulos_nota": "Valores en COP, no en USD. 1 unidad / 190.000 COP; el monto coincide con el único registro web de la Matriz COL (21/dic)."
+      },
+      "ads": {
+        "meta_spend_usd": 335.14,
+        "meta_compras": 7,
+        "meta_ingresos_usd": 584,
+        "meta_roas": 1.74,
+        "meta_cpa_usd": 47.88,
+        "meta_impresiones": 248132,
+        "meta_alcance": 108176,
+        "meta_clics": 8828,
+        "meta_link_clics": 4360,
+        "meta_ctr": 3.56,
+        "meta_frecuencia": 2.29,
+        "prev_meta_spend_usd": 14.7,
+        "prev_meta_compras": 1,
+        "prev_meta_ingresos_usd": 25,
+        "prev_meta_roas": 1.7,
+        "prev_meta_cpa_usd": 14.7,
+        "prev_meta_impresiones": 10672,
+        "prev_meta_alcance": 6182,
+        "prev_meta_clics": 178,
+        "prev_meta_link_clics": 93,
+        "prev_meta_ctr": 1.67,
+        "prev_meta_frecuencia": 1.73,
+        "eficiencia": {
+          "ctr": 3.56,
+          "cpm": 1.35,
+          "cpc": 0.038,
+          "freq_max": 10.84,
+          "freq_max_adset": "RMK Comfort | Vio o carrito 14d sin compra | Catálogo",
+          "cpa": 47.88,
+          "note": "Los dos ad sets de remarketing de catálogo pasan el umbral de 5x: Comfort 10,84x y Black 8,60x, con unas 250 personas de alcance cada uno, $24,19 de gasto y 0 compras. El resto está entre 1,39x y 2,85x. BOU Black Ventas: ROAS 3,70 y CPA $31,46. BOU Comfort: ROAS 0,71 y CPA $55,35."
+        },
+        "ad_sets": [
+          {
+            "adset_name": "Black | Amplio Advantage+ | Quito+GYE sugerido 20-45 | ATC",
+            "campaign_name": "EC | BOU Black | Ventas | Lanzamiento $150 hasta 25-12",
+            "status": "ACTIVE",
+            "spend": 125.85,
+            "impressions": 106032,
+            "reach": 43649,
+            "frequency": 2.4292,
+            "clicks": 3726,
+            "link_clicks": 1726,
+            "purchases": 4
+          },
+          {
+            "adset_name": "A | Intereses athleisure-yoga-urbano | Quito+GYE 18-30 | ATC",
+            "campaign_name": "EC | BOU Comfort | Ventas | Frio ATC",
+            "status": "ACTIVE",
+            "spend": 83.66,
+            "impressions": 62827,
+            "reach": 22082,
+            "frequency": 2.8452,
+            "clicks": 2082,
+            "link_clicks": 1033,
+            "purchases": 0
+          },
+          {
+            "adset_name": "B | Amplio Advantage+ | Quito+GYE sugerido 18-35 | ATC",
+            "campaign_name": "EC | BOU Comfort | Ventas | Frio ATC",
+            "status": "ACTIVE",
+            "spend": 82.39,
+            "impressions": 46452,
+            "reach": 21868,
+            "frequency": 2.1242,
+            "clicks": 2011,
+            "link_clicks": 1000,
+            "purchases": 3
+          },
+          {
+            "adset_name": "Black Tráfico | Amplio | Quito+GYE 20-45 | Visitas",
+            "campaign_name": "EC | BOU Black | Tráfico | Post IG Lolabúm",
+            "status": "ACTIVE",
+            "spend": 19.05,
+            "impressions": 27955,
+            "reach": 20076,
+            "frequency": 1.3925,
+            "clicks": 903,
+            "link_clicks": 530,
+            "purchases": 0
+          },
+          {
+            "adset_name": "RMK Comfort | Vio o carrito 14d sin compra | Catálogo",
+            "campaign_name": "EC | Comfort + Black | Catálogo | Remarketing 14d",
+            "status": "ACTIVE",
+            "spend": 14.09,
+            "impressions": 2698,
+            "reach": 249,
+            "frequency": 10.8353,
+            "clicks": 45,
+            "link_clicks": 28,
+            "purchases": 0
+          },
+          {
+            "adset_name": "RMK Black | Vio o carrito 14d sin compra | Catálogo",
+            "campaign_name": "EC | Comfort + Black | Catálogo | Remarketing 14d",
+            "status": "ACTIVE",
+            "spend": 10.1,
+            "impressions": 2168,
+            "reach": 252,
+            "frequency": 8.6032,
+            "clicks": 61,
+            "link_clicks": 43,
+            "purchases": 0
+          },
+          {
+            "adset_name": "V | R Video viewers 14d + Web 180d | EC 18-55 | ATC",
+            "campaign_name": "EC | Don Medardo | F3 Ventas | Remarketing ATC",
+            "status": "ACTIVE",
+            "spend": 0,
+            "impressions": 0,
+            "reach": 0,
+            "frequency": 0,
+            "clicks": 0,
+            "link_clicks": 0,
+            "purchases": 0
+          }
+        ],
+        "nota": "Meta Ads vía Windsor.ai (cuenta 877286016115641), 21-27 dic. Compras: BOU Black 4 / $466; BOU Comfort 3 / $118, una de ellas (domingo 27) sin valor registrado, así que el ROAS puede estar algo subestimado. «Lanzamiento $150 hasta 25-12» gastó $62,83 el 26 y 27 y $22,65 el lunes 28, sin compras atribuidas."
+      },
+      "hallazgos_tecnicos": [
+        {
+          "tag": "critical",
+          "tagLabel": "Crítico",
+          "title": "PrestaShop EC/COL sigue sin lectura",
+          "body": "bouentertainment.com/api y co.bouentertainment.com/api responden 301 hacia ec./co.boufashion.com (comprobado hoy), dominio que la red del entorno bloquea según las corridas diarias. El último dato válido es del 17/nov. Los 0 de pedidos significan SIN DATO.",
+          "action": "Agregar ec.boufashion.com y co.boufashion.com a la lista blanca de red y actualizar la URL base del webservice en las tareas."
+        },
+        {
+          "tag": "critical",
+          "tagLabel": "Crítico",
+          "title": "daily-log.json lleva tres meses sin llegar a main",
+          "body": "main de bou-dashboard-data termina el 30/sep; las tareas diaria y de cierre publican en ramas claude/*. Según sus notas, el Command Center lee main y por eso no muestra nada posterior.",
+          "action": "Pasar a main la rama claude/epic-galileo-2gji1z (209 días, hasta el 28/dic) y revisar por qué las tareas no mergean su PR."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "Las tareas diarias siguen sin leer GA4 Colombia",
+          "body": "Las filas diarias marcan 0 sesiones porque consultan solo la propiedad 414923086. Este reporte lee Colombia aparte, en la 559350153.",
+          "action": "Agregar la propiedad 559350153 a las tareas diaria y de cierre."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "El daily-log se queda corto en ventas y mensajes",
+          "body": "Para EC suma 13 compras / $1.007,38 contra 32 / $2.335,38 en GA4, y 75 leads contra 210 en Kommo. En mensajes, los días releídos completos por las tareas (22 al 27) más el lunes hasta las 18:00 dan al menos 1.144 entrantes, contra los 801 publicados.",
+          "action": "Que el corte de la mañana corrija la fila del día anterior; hoy lo relee, pero solo lo anota."
+        }
+      ],
+      "hallazgos_ventas": [
+        {
+          "tag": "critical",
+          "tagLabel": "Crítico",
+          "title": "54 leads calientes y 34 chats sin leer",
+          "body": "Los leads en «datos bancarios» pasaron de 21 a 54 en el funnel de 30 días. El lunes 28 cerró peor: 56 calientes y 47 chats sin leer. Además hay 32 por entregar, 14 por facturar y 4 con falta de stock.",
+          "action": "Repartir los 54 leads calientes entre el equipo y contactarlos hoy, empezando por los más recientes."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "BOU Black sigue pautando una oferta «hasta el 25-12»",
+          "body": "Fue la mejor campaña: $125,85, 4 compras, $466 y ROAS 3,70. Pero el 26 y 27 gastó $62,83, la mitad de su gasto de la semana, sin compras atribuidas, y el lunes 28 otros $22,65.",
+          "action": "Decidir si la oferta de $150 continúa. Si terminó, pausar o cambiar el anuncio; si sigue, corregir la fecha."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "BOU Comfort gasta más de lo que devuelve",
+          "body": "$166,05 por 3 compras y $118 (ROAS 0,71). Las 3 compras salieron del ad set B, amplio; el A, por intereses, gastó $83,66 sin ninguna. Una compra llegó sin valor, así que el ROAS real puede ser algo mayor.",
+          "action": "Pausar el ad set A y dejar el presupuesto en el B."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "Remarketing agotado: la misma persona vio el anuncio 11 veces",
+          "body": "RMK Comfort llegó a 10,84x y RMK Black a 8,60x sobre unas 250 personas cada uno: $24,19 y 0 compras. La audiencia es demasiado pequeña.",
+          "action": "Pausarlos o ampliar la ventana de 14 a 30 días o más."
+        },
+        {
+          "tag": "watch",
+          "tagLabel": "Vigilar",
+          "title": "0 compras el miércoles 23",
+          "body": "369 sesiones y ninguna compra en GA4, entre un martes de 13 y un jueves de 6. A las 18:00 ya había 44 begin_checkout y 9 add_payment_info. La causa no está confirmada.",
+          "action": "Revisar en PrestaShop y en la pasarela si hubo pedidos o pagos fallidos ese día."
+        },
+        {
+          "tag": "opportunity",
+          "tagLabel": "Oportunidad",
+          "title": "El cuero sube el ticket medio a $73",
+          "body": "7 chaquetas por $1.100, el 48% de la venta de artículos. Pino Supay sigue vendiendo (22 unidades, $974) y UMBRAL es el buzo más pedido, con 7.",
+          "action": "Confirmar stock por talla de -593 y UMBRAL, y resolver los 4 leads en «Falta stock»."
+        }
+      ],
+      "acciones": [
+        {
+          "title": "Contactar los 54 leads calientes de Ecuador",
+          "body": "Ya pidieron datos bancarios. Cerrar los más recientes primero y vaciar los chats sin leer (47 al cierre del lunes 28).",
+          "owner": "Equipo comercial EC",
+          "timing": "Hoy"
+        },
+        {
+          "title": "Decidir qué pasa con la oferta de $150 de BOU Black",
+          "body": "La campaña dice «hasta 25-12» y sigue gastando: $85,48 del 26 al 28 sin compras atribuidas.",
+          "owner": "CEO / Marketing",
+          "timing": "Hoy"
+        },
+        {
+          "title": "Recortar la pauta que no vende",
+          "body": "Pausar el ad set A de Comfort ($83,66, 0 compras) y los dos de remarketing de catálogo ($24,19, 0 compras).",
+          "owner": "Marketing / trafficker",
+          "timing": "Hoy"
+        },
+        {
+          "title": "Revisar el checkout del 23 de diciembre",
+          "body": "Comprobar si hubo pedidos, pagos fallidos o una falla de medición.",
+          "owner": "Web",
+          "timing": "Esta semana"
+        },
+        {
+          "title": "Poner al día la facturación y las entregas",
+          "body": "El lunes 28 se facturaron 52 documentos por $2.991,91, 32 de ellos de los eventos Navidarks del 19 y 20. Quedan 16 proformas pendientes por $2.455,85.",
+          "owner": "Operaciones / Contabilidad",
+          "timing": "Antes del 31"
+        },
+        {
+          "title": "Corregir las fuentes de datos",
+          "body": "Permitir ec./co.boufashion.com en la red, llevar daily-log a main y sumar la propiedad GA4 559350153 a las tareas diarias.",
+          "owner": "Luis / admin de la organización",
+          "timing": "Esta semana"
+        }
+      ],
+      "notas_verificacion": [
+        "Semana: lun 21 a dom 27 dic 2026 (ISO W52); previa 14-20 dic.",
+        "daily-log.json leído de la rama claude/epic-galileo-2gji1z de getbou/bou-dashboard-data (cierre 28/dic, la más reciente); main sigue en el 30/sep. Sáb 26 y dom 27 con parcial=true: sus mensajes y ventas solo llegan hasta la mañana.",
+        "GA4 vía Windsor.ai: EC propiedad 414923086, hostname ec.boufashion.com; COL propiedad 559350153, hostname co.boufashion.com. Usuarios = usuarios activos deduplicados de la semana. La semana previa se volvió a consultar y coincide con lo publicado en W51.",
+        "GA4 COL reporta en COP: ga4_ingresos_usd se deja en 0 y el valor va en ga4_ingresos_cop. El total USD del reporte no incluye Colombia.",
+        "PrestaShop: prestashop_* null los 7 días. Ventas PrestaShop en 0 = SIN DATO.",
+        "Meta Ads vía Windsor.ai: 7 ad sets, 6 con gasto. La semana previa tuvo solo $14,70 de gasto, así que las comparaciones porcentuales de Meta no son útiles. Frecuencia ponderada = impresiones/alcance sumados (aproximada, porque el alcance no es aditivo).",
+        "Kommo: mensajería = suma de daily-log; lapso = promedio de los días con valor (EC 6 días, COL 3 días). Backlog y funnel = snapshot del dom 27/dic en la mañana.",
+        "Leads nuevos: conteo directo en la API de Kommo por fecha de creación, días completos (EC 210, COL 4; previa EC 487, COL 4).",
+        "Contífico (daily-log): 41 documentos por $2.129,29, con corte a las 18:00. No incluye los 52 documentos por $2.991,91 emitidos el lunes 28, en buena parte facturación atrasada de los eventos Navidarks del 19 y 20/dic; entran en W53.",
+        "Matriz COL: 1 registro por 190.000 COP (21/dic) según las filas diarias. No se releyó la hoja; puede haber cargas posteriores.",
+        "Verificación visual de reporte-semanal.html hecha en una copia local de la página con estos datos; la página publicada queda pendiente de revisión manual por Luis. Los gráficos no se pudieron comprobar (librería externa bloqueada). La frase fija de la página «Colombia sigue siendo el mercado de mayor volumen» no corresponde a los datos (62 usuarios vs 1.857 en EC): es texto del HTML, que esta tarea no edita."
       ]
     }
   ]
